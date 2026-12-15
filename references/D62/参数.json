@@ -1,0 +1,76 @@
+{
+  "Cop": {
+    "mask": 607,
+    "radius": 42,
+    "peakResidualM": 9.16
+  },
+  "Terr": {
+    "mask": 1331,
+    "radius": 22,
+    "peakResidualM": 4.63
+  },
+  "gateAdjustment": 0.650251360731577,
+  "datum": 14.393438197540927,
+  "gridFABcheck_medianAbsM": 1.4583329024896878,
+  "bounds": [
+    -2432,
+    -3968,
+    1280,
+    1024
+  ],
+  "origin": [
+    -2431.5,
+    -3967.5
+  ],
+  "size": [
+    3712,
+    4992
+  ],
+  "inputGridM": 10,
+  "angleDeg": 27.339861806,
+  "metresPerBlock": 0.5,
+  "step": 0.5,
+  "nodataHeight": null,
+  "encode": "(Y+64)*64",
+  "roadOutside": 0,
+  "bedDepth": [
+    1,
+    8
+  ],
+  "transform": "[E,N] = [X+0.5,Z+0.5] @ R / 2",
+  "R": [
+    [
+      0.888297926065588,
+      -0.4592676720035661
+    ],
+    [
+      -0.4592676720035661,
+      -0.888297926065588
+    ]
+  ],
+  "scripts": [
+    "trial61.py",
+    "level62.py",
+    "gis62.py",
+    "report62.py",
+    "check62.cjs"
+  ],
+  "baseline": "../D61/校验.json",
+  "zones": {
+    "1": "平原",
+    "2": "山地",
+    "3": "海岸",
+    "4": "过渡"
+  },
+  "ground": "height.png",
+  "water": "water.png",
+  "surface": "visible.png",
+  "pads": "八项试调。地坪与看台不写入地形",
+  "roads": "整平后的道路实际 Y，同 height 编码",
+  "reviewOnly": [
+    "../D60/new.png",
+    "../D61/new.png"
+  ],
+  "joins": "1–5 仅沿用平面定位，按 D62 接地修订表试排",
+  "play": "沿用原七场用地索引。运动面见场地复核.csv，北侧足球场不变"
+}

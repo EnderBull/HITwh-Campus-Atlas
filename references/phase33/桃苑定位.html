@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>桃苑小区 · 影像核对</title>
+<style>body{margin:0;background:#eef2ef;font:15px/1.65 "Microsoft YaHei",sans-serif;color:#163b3b}main{max-width:1380px;margin:auto;display:grid;grid-template-columns:1.35fr 1fr;gap:18px;padding:14px}svg{width:100%;height:auto;display:block}#frame{overflow:auto;max-height:90vh}section{background:white;align-self:start;padding:18px;border-radius:10px}h2{margin:4px 0;font-size:20px}button{font:inherit;padding:5px 12px;margin:0 3px 8px 0;background:white;border:1px solid #8eaaa5;border-radius:7px;cursor:pointer}a{color:#145c5d}img{max-width:100%}p{margin:.4em 0 1em}small{color:#486666}#recent{width:100%;image-rendering:pixelated} @media(max-width:850px){main{display:block}section{margin-top:10px}}</style>
+<main><div><button onclick="toggleLayer('towers')">楼号开关</button><button onclick="toggleLayer('unknown')">待核区开关</button><button onclick="toggleLayer('names')">地标开关</button><button onclick="document.querySelector('#frame svg').style.width='175%'">放大</button><button onclick="document.querySelector('#frame svg').style.width='100%'">适应</button><div id="frame"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 765 825" width="1530" height="1650" style="font-family:Microsoft YaHei, sans-serif">
+<rect width="765" height="825" fill="#103337"/>
+<text x="22" y="35" font-size="23" font-weight="bold" fill="white">桃苑小区　18、19、21 号楼定位</text>
+<text x="23" y="59" font-size="13" fill="#b4dad2">哈尔滨工业大学（威海）　·　按校方总图配对，黄色线沿可见屋顶</text>
+<text x="742" y="34" font-size="18" text-anchor="end" fill="#ffe586">2025.05.19</text><text x="742" y="57" font-size="13" text-anchor="end" fill="#c4ddd6">卫星影像采集日期</text>
+<g transform="translate(0 76)">
+<image xlink:href="dates/taoyuan.jpg" width="765" height="714"/>
+<g id="names" font-size="15" fill="white" text-anchor="middle">
+<g fill="#0a252ad9"><rect x="454" y="53" width="105" height="29" rx="5"/><rect x="451" y="340" width="103" height="29" rx="5"/><rect x="664" y="365" width="82" height="29" rx="5"/><rect x="700" y="17" width="46" height="74" rx="5"/></g>
+<text x="506" y="73">柳苑小区</text><text x="502" y="360">篮球场</text><text x="705" y="385">体育场</text>
+<path d="M723 26L712 56L723 50L734 56Z" fill="#fff"/><text x="723" y="78">北</text>
+</g>
+<g id="unknown">
+<path d="M220 160L343 193L449 236L388 372L279 339L213 311L246 230Z" fill="#34dfed18" stroke="#78f0fc" stroke-width="2.5" stroke-dasharray="8 6"/>
+<rect x="247" y="247" width="166" height="47" rx="6" fill="#082d39ec"/><text x="330" y="266" text-anchor="middle" fill="#83f5ff" font-size="14" font-weight="bold">北侧待核区</text><text x="330" y="285" fill="#fff" text-anchor="middle" font-size="12">总图另绘 4 栋 17 层住宅</text>
+</g>
+<g id="towers">
+<defs><path id="rims" d="M207 329L270 358L257 384L196 355Z M160 407L237 445L225 474L147 435Z M254 469L333 507L320 534L241 495Z"/>
+<path id="leads" d="M141 341H169L202 348 M116 464H136L158 440 M326 520L363 542H383"/></defs>
+<g stroke-linejoin="round" fill="none"><g stroke="#272619" stroke-width="5"><use xlink:href="#rims"/><use xlink:href="#leads"/></g><g stroke="#ffe750" stroke-width="2.7"><use xlink:href="#rims"/><use xlink:href="#leads"/></g></g>
+<g stroke="#2c2b16" stroke-width="1.5" fill="#ffe45e"><rect x="33" y="320" width="108" height="42" rx="6"/><rect x="9" y="443" width="108" height="42" rx="6"/><rect x="382" y="521" width="108" height="42" rx="6"/></g>
+<g fill="#182d2c" font-weight="bold" font-size="20"><text x="43" y="348">18号<tspan font-size="13" dx="6">15层</tspan></text><text x="19" y="471">19号<tspan font-size="13" dx="6">15层</tspan></text><text x="392" y="549">21号<tspan font-size="13" dx="6">11层</tspan></text></g></g>
+<g transform="translate(18 662)"><rect width="127" height="38" rx="5" fill="#0a252aca"/><path d="M17 20v7h93v-7" stroke="white" stroke-width="2" fill="none"/><text x="64" y="17" fill="white" text-anchor="middle" font-size="13">约 50 米</text></g>
+</g><text x="20" y="813" font-size="12" fill="#e3f1ed">底图 © Esri / Vantor　·　楼号与层数据校方 B02 待批总图　·　屋顶投影仅供认楼，不代表墙脚或用地边界</text></svg></div></div>
+<section><h2>① 校方总图局部</h2><p>上北下南。18 号在北，19 号在西南，21 号在东南。右边的长条 7 层住宅是 16 号。</p>
+<svg viewBox="2140 12960 840 840"><image href="../B02/B02_02.jpg" width="12980" height="18349"/></svg>
+<small><a href="../B02/B02_02.jpg">B02 原图</a>　<a href="../B06/B06_01.png">校方组图</a>　<a href="dates/taoyuan.jpg">无标记卫星图</a>　<a href="dates/taoyuan.json">采集信息</a></small>
+<h2>② 北侧待核区</h2><p>青色虚线只指示核查方向。旧影像以草地和停车场为主，4 栋 17 层住宅暂不放样。</p>
+<h2>③ 2026 年校园影像</h2>
+<button onclick="scene('20261130')">11 月 30 日</button><button onclick="scene('20261014')">10 月 14 日</button><button onclick="scene('20260919')">9 月 19 日</button>
+<svg viewBox="0 0 248 234"><image id="recent" href="dates/20261130.png" width="248" height="234"/><rect x="91" y="119" width="25" height="31" fill="none" stroke="#ffed4b" stroke-width="1"/></svg><small id="date">20261130</small>　<small>黄框约示桃苑及北侧地块。Copernicus Sentinel-2 L2A，10 米/像素，仅供大范围比对。经 Microsoft Planetary Computer 获取。</small></section></main>
+<script>function toggleLayer(id){const s=document.getElementById(id).style;s.display=s.display==='none'?'':'none'}function scene(d){document.getElementById('recent').setAttribute('href','dates/'+d+'.png');document.getElementById('date').textContent=d}</script></html>

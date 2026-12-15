@@ -1,0 +1,1 @@
+{"url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=13588747.335502822,4512843.799700483,13589267.539497552,4513329.323428898&bboxSR=3857&imageSR=3857&size=765,714&format=jpg&f=image", "sourcePixels": [945, 1260, 1395, 1680], "scale": 1.7}

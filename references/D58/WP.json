@@ -1,0 +1,42 @@
+{
+  "Ridge": {
+    "min": 196.0,
+    "max": 363.0,
+    "wrong": 131132,
+    "maxError": 0.5,
+    "integerMismatch": 0,
+    "waterMismatch": 0,
+    "wet": 0,
+    "columns": 262144
+  },
+  "Main": {
+    "min": -5.0,
+    "max": 32.0,
+    "wrong": 272723,
+    "maxError": 0.5,
+    "integerMismatch": 0,
+    "waterMismatch": 0,
+    "wet": 0,
+    "columns": 589824
+  },
+  "Dorm": {
+    "min": 43.0,
+    "max": 124.0,
+    "wrong": 147821,
+    "maxError": 0.5,
+    "integerMismatch": 0,
+    "waterMismatch": 0,
+    "wet": 0,
+    "columns": 327680
+  },
+  "Bay": {
+    "min": -17.0,
+    "max": 284.0,
+    "wrong": 823119,
+    "maxError": 0.5,
+    "integerMismatch": 0,
+    "waterMismatch": 154460,
+    "wet": 0,
+    "columns": 1802240
+  }
+}

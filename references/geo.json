@@ -1,0 +1,16 @@
+{
+ "G01_osm.json": "https://api.openstreetmap.org/api/0.6/relation/17344859/full.json",
+ "G02_osm.json": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A40%5D%3B%28way%5Bbuilding%5D%2837.520%2C122.060%2C37.541%2C122.088%29%3Bway%5Bhighway%5D%2837.520%2C122.060%2C37.541%2C122.088%29%3Bway%5Bnatural%5D%2837.520%2C122.060%2C37.541%2C122.088%29%3Bway%5Bleisure%5D%2837.520%2C122.060%2C37.541%2C122.088%29%3B%29%3Bout%20geom%3B",
+ "G03_image.jpg": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=122.060,37.520,122.088,37.541&bboxSR=4326&imageSR=3857&size=2700,2550&format=jpg&f=image",
+ "G04_page.html": "https://commons.wikimedia.org/wiki/Category:Harbin_Institute_of_Technology,_Weihai",
+ "G05_osm.xml": "https://api.openstreetmap.org/api/0.6/map?bbox=122.066,37.522,122.083,37.539",
+ "G06_osm.xml": "https://api.openstreetmap.org/api/0.6/map?bbox=122.069,37.523,122.085,37.540",
+ "G07_date.json": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/0/query?geometry=122.077,37.530&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=json",
+ "G08_info.json": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer?f=pjson",
+ "G11_date.json": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/0/query?geometry=122.076,37.537&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=json",
+ "G12_date.json": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/0/query?geometry=122.074,37.532&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=json",
+ "G13_date.json": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/0/query?geometry=122.078,37.526&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=json",
+ "G14_date.json": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/0/query?geometry=122.081,37.532&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=json",
+ "G15_date.json": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/0/query?geometry=122.071,37.534&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=json",
+ "G16_osm.xml": "https://api.openstreetmap.org/api/0.6/map?bbox=122.068,37.522,122.085,37.541"
+}

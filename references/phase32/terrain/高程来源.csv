@@ -1,0 +1,4 @@
+﻿文件,下载地址,SHA256
+cop.tif,https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N37_00_E122_00_DEM/Copernicus_DSM_COG_10_N37_00_E122_00_DEM.tif,84ec3f34cfd3a2d049eb8ac1128f7ff37fbf702a3bf4e58d5aadf6e6f8b6524d
+t6873.png,https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6873/3173.png,d5a5eb56c295b02b54d123148b94d592a401290136de5b2e5ec9fedb10a086ec
+t6874.png,https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6874/3173.png,2ee3ce752266fcd628dc864c7715b5627dccace1e55cb61673edae6d13b2533f

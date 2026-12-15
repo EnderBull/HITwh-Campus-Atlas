@@ -1,0 +1,6 @@
+<PAMDataset>
+  <GeoTransform>  0.0000000000000000e+00,  1.0000000000000000e+00,  0.0000000000000000e+00,  2.1760000000000000e+03,  0.0000000000000000e+00, -1.0000000000000000e+00</GeoTransform>
+  <PAMRasterBand band="1">
+    <NoDataValue le_hex_equiv="000000000000F87F">nan</NoDataValue>
+  </PAMRasterBand>
+</PAMDataset>

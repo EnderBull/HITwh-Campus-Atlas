@@ -1,0 +1,5 @@
+{
+  "cop.tif": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N37_00_E122_00_DEM/Copernicus_DSM_COG_10_N37_00_E122_00_DEM.tif",
+  "t6873.png": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6873/3173.png",
+  "t6874.png": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6874/3173.png"
+}

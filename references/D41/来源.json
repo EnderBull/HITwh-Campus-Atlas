@@ -1,0 +1,12 @@
+{
+  "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N30E120-N40E130_FABDEM_V1-2.zip",
+  "archive_bytes": 641627921,
+  "member": "N37E122_FABDEM_V1-2.tif",
+  "member_bytes": 6434670,
+  "crc32": "f7897891",
+  "sha256": "dd0e3b411c28c5fae89108c984175e88d41171bfdced88c605fe68b241135346",
+  "date": "2026-12-14",
+  "doi": "https://doi.org/10.5523/bris.s5hqmjcdj8yo2ibzi9b4ew3sn",
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "source": "Neal, Hawker et al. (2023), University of Bristol, FABDEM V1-2"
+}
