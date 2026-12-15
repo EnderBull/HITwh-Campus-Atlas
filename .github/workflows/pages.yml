@@ -1,0 +1,73 @@
+name: Publish campus atlas
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Prepare static site and photo previews
+        run: |
+          python3 -m venv "$RUNNER_TEMP/atlas"
+          source "$RUNNER_TEMP/atlas/bin/activate"
+          python -m pip install --only-binary=:all: "Pillow>=11,<14"
+          python - <<'PY'
+          from pathlib import Path
+          from shutil import copytree, copyfile
+          from PIL import Image, ImageOps
+
+          site = Path('_site')
+          site.mkdir()
+          copytree('references', site / 'references')
+          copyfile('LICENSE', site / 'LICENSE')
+          nav = Path('校园资料导航.html')
+          page = nav.read_text(encoding='utf8').replace(
+              '本地索引', '<a href="https://github.com/EnderBull/HITwh-Campus-Atlas/tree/main/参考照片">全尺寸参考照片 ↗</a>')
+          for name in [nav.name, 'index.html']:
+              (site / name).write_text(page, encoding='utf8')
+
+          for photo in Path('参考照片').rglob('*'):
+              if not photo.is_file() or photo.suffix.lower() not in ('.jpg', '.jpeg'):
+                  continue
+              target = site / photo
+              target.parent.mkdir(parents=True, exist_ok=True)
+              with Image.open(photo) as im:
+                  if max(im.size) <= 2048:
+                      copyfile(photo, target)
+                  else:
+                      im.thumbnail((2048, 2048), Image.Resampling.LANCZOS)
+                      ImageOps.exif_transpose(im).convert('RGB').save(
+                          target, quality=85, progressive=True, icc_profile=im.info.get('icc_profile'))
+
+          size = sum(p.stat().st_size for p in site.rglob('*') if p.is_file())
+          print(f'Site size: {size:,} bytes')
+          if size >= 980_000_000:
+              raise SystemExit('Site exceeds the Pages size budget')
+          PY
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  deploy:
+    runs-on: ubuntu-latest
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
