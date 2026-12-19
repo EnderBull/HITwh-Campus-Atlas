@@ -1,0 +1,24 @@
+{
+  "R06": {
+    "eave": 32.9,
+    "rise": 3.1,
+    "balcony": 16.6,
+    "pediment": 36.6,
+    "domeTop": 62.8,
+    "redBase": 49.1,
+    "drumZ": -733.7,
+    "pixelResidualMedian": 6.8,
+    "points": 22
+  },
+  "U25": {
+    "eave": 31.2,
+    "rise": 3.7,
+    "balcony": 15.4,
+    "pediment": 33.8,
+    "domeTop": 62.5,
+    "redBase": 50.1,
+    "drumZ": -724.2,
+    "pixelResidualMedian": 3.4,
+    "points": 18
+  }
+}

@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#113e3c">
+<title>全校实勘清单 · 哈工大（威海）校园复原</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:139px}body{margin:0;color:#1c3437;background:#f5f5ef;font:16px/1.62 "PingFang SC","Microsoft YaHei",system-ui,sans-serif;overflow-wrap:anywhere}
+.wrap{max-width:875px;padding:0 22px;margin:auto}header{background:#113e3c;color:#fff;padding:28px 0 25px}.mast,.flex,.line,nav,.utility{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.mast,.line{justify-content:space-between}.mast{font-size:12px;letter-spacing:1.5px;color:#c5ded5}.mast b{color:#ffcf88}h1{font-size:clamp(30px,5.5vw,43px);margin:16px 0 5px;line-height:1.28;letter-spacing:.04em}p,h2,h3{margin:0}header p{color:#daeae3;font-size:15px}header strong{color:#ffdb99}.rail{border-block:1px solid #cfdbd3;background:#fff;position:sticky;top:0;z-index:2;box-shadow:0 2px 8px #142f2a08}.rail .wrap{padding-block:9px}.utility{gap:6px}.utility input{flex:1 1 155px;min-width:0;color:#102e2f;background:#f2f5f2;border:1px solid #cedbd5;padding:6px 10px}
+button,input,textarea,select{font:inherit;accent-color:#126a5b;border-radius:8px}button,select,a{color:#144e48}button,select{cursor:pointer;background:white;border:1px solid #c4d4ce;padding:7px 11px;font-size:14px;font-weight:600}button.primary,button:hover{border-color:#116356;background:#116356;color:white}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #ce762a;outline-offset:2px}
+.progress{margin:6px 0 0;display:flex;align-items:center;gap:10px;font-size:13px;font-variant-numeric:tabular-nums}progress{flex:1;min-width:36px;width:30%;height:10px}a{text-underline-offset:.22em}.guide{padding:19px 0 12px}.guide p{font-size:15px;margin-bottom:7px}.guide p:first-child{border-left:4px solid #d6863b;padding-left:12px}.muted,.from{color:#526964;font-size:14px}nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:10px 0 14px}nav a{text-decoration:none;display:flex;gap:6px;align-items:center;font-size:14px;font-weight:600;border:1px solid #cddbd1;padding:9px;border-radius:9px;background:white}nav b{font:600 12px/1.5 monospace;color:#986031}nav a:hover{border-color:#1d7067}
+.zone{padding:21px 0 7px}.zone h2{font-size:22px;line-height:1.34;color:#113e3c}.zone h2 i{font:500 15px/1.4 monospace;display:inline-block;background:#1a504b;color:#fff;padding:4px 7px;border-radius:5px;vertical-align:middle;margin-right:9px}.zone>.line{align-items:baseline;gap:4px}.zone>.line a{font-size:13px}.zone>p{margin:6px 0 12px}article{background:#fff;border-radius:13px;border:1px solid #d6dfd7;padding:17px 20px 12px;margin-bottom:12px;break-inside:avoid}article[data-rank="1"]{border-left:4px solid #ce792e;padding-left:17px}article.done{background:#eef6ee}h3{font-size:18px;line-height:1.5;margin:4px 0}h3 a{text-decoration:none;color:#122f30}.id,.badge,.count{font-size:13px;font-weight:600}.id{color:#1b5f57;letter-spacing:.08em}.badge{padding:1px 7px;border-radius:5px;color:#466961;background:#edf2ee}article[data-rank="1"] .badge{color:#834819;background:#fff0dd}article[data-rank="3"] .badge{color:#515e67;background:#eff0f2}.count{margin-left:auto;color:#55706a}.from{padding-bottom:8px}.from b{color:#20645b;margin-right:8px}
+label.task{cursor:pointer;display:flex;align-items:flex-start;border-top:1px solid #e9ede9;padding:9px 0;gap:11px}input[type=checkbox]{height:20px;width:20px;margin:3px 0 0;flex-shrink:0;cursor:pointer}input:checked+span{color:#50776b}textarea{display:block;resize:vertical;border:1px solid #d4e0d9;background:#f8faf8;min-height:46px;width:100%;padding:9px 11px;line-height:1.45;margin:5px 0 4px;color:#123736}textarea::placeholder{color:#657875}.data{font-size:13px;margin-top:8px}footer{border-top:1px solid #ceddd6;padding:18px 0 64px;margin-top:18px}.notice{background:#fff0df;padding:12px;margin:16px 0;border-radius:8px}.interactive{display:none}.on .interactive{display:block}#report{height:44vh}[hidden]{display:none!important}
+@media(max-width:680px){.wrap{padding:0 14px}nav{grid-template-columns:repeat(2,1fr)}.zone h2{font-size:19px}article{padding:13px 14px 9px}article[data-rank="1"]{padding-left:11px}header{padding:20px 0}header p{font-size:14px}h3{font-size:17px}.utility button,.utility select{padding:8px 9px}.utility input{flex-basis:80px}.mast{letter-spacing:.5px}.zone>.line{gap:6px}html{scroll-padding-top:126px}}
+@media(max-width:365px){.utility input{flex-basis:100%}html{scroll-padding-top:165px}.progress{font-size:12px}}
+@media print{.rail,nav,.interactive,.on .interactive,.zone a[href="#map"],.data,footer a,#empty,button{display:none!important}body,.wrap,article,header{background:white!important;color:#111!important;font-size:10pt;padding:0}header *{color:#111!important}h1{font-size:19pt;margin:8px 0}.zone{padding:6pt 0}.zone h2{font-size:14pt}.zone>.line,.zone>p{break-after:avoid}article,article[data-rank="1"]{padding:7pt;margin:4pt 0}.task,label.task{padding:3pt 0}.task input{height:12pt;width:12pt}textarea{font-size:10pt;min-height:26pt}textarea::placeholder{color:transparent}h3{font-size:12pt}.from,.guide p{font-size:10pt}.guide{padding:6pt 0}.mast{font-size:8pt}}
+</style>
+<header id="top"><div class="wrap"><div class="mast"><span><b>HITwh</b>　校园复原 / 现场记录</span><span>2026.12.18</span></div>
+<h1>全校实勘清单</h1><p>8 个片区 · 57 个观察点 · 15 个优先点。<strong>时间紧先走东区。</strong> 每处能确认一项就记一项。</p></div></header>
+<div class="rail interactive"><div class="wrap">
+<div class="utility"><input id="search" type="search" placeholder="搜楼名、路口…" aria-label="搜索地点和核查项"><select id="view" aria-label="筛选"><option value="all">全部</option><option value="one">优先</option><option value="left">未完成</option><option value="notes">已记录</option></select><button id="save" class="primary">导出记录</button></div>
+<div class="progress"><span id="progress">核实 0 / 127 项</span><progress id="bar" value="0" max="127" aria-label="核实进度"></progress><a href="#map" id="back">目录 ↑</a></div></div></div>
+<main class="wrap">
+<section class="guide" id="map"><p><strong>东区优先走法</strong>　<a href="#s11">东 01–02</a> 看 A 楼西低屋、南门和东坡，<a href="#s13">东 03–06</a> 找医院到后勤院的实际走法，再看 <a href="#s24">实 04</a> 金工、<a href="#s21">实 01–03</a> C、E、F 楼。如果只来得及核实一件事，就拍医院西边小路的两头。</p>
+<p>每处先退远拍楼和路口同框，再从转角拍到另一面和墙脚。坡路从低向高数，分段记级数、平台步数和岔口。照片用编号或时间对应，方向不确定可写朝向哪座楼。</p>
+<nav><a href="#z1"><b>01</b> A 楼与东门</a><a href="#z2"><b>02</b> 实习区</a><a href="#z3"><b>03</b> 南门与主轴</a><a href="#z4"><b>04</b> 体育场与西南</a><a href="#z5"><b>05</b> 中部生活区</a><a href="#z6"><b>06</b> 北坡与花园</a><a href="#z7"><b>07</b> 北部教学区</a><a href="#z8"><b>08</b> 后海</a></nav>
+<p class="muted">题目是待核实的线索。六格等数字指游戏暂值，实地用步数或并行人数即可。只看公共区域，避开人脸、车牌和住宅内部。被遮或封闭直接备注，无需进院、登高或航拍。</p>
+<p class="muted" id="storage">浏览器未启用脚本时仍可阅读或打印，勾选和备注请另存。手机文件预览可能不支持保存。</p>
+<div id="out" hidden><p id="how"></p><textarea readonly id="report" aria-label="可复制的完整记录"></textarea><div class="flex"><button id="choose">选中全文</button><button id="close">收起</button></div></div></section>
+<p id="empty" class="notice" hidden>没有符合的点位。<button id="reset">显示全部</button></p>
+<section class="zone" id="z1"><div class="line"><h2><i>01</i>A 楼与东门一带</h2><a href="#map">回目录 ↑</a></div><p class="muted">从主楼东侧到 A 楼，再沿校内道路向东。到医院前先找岔口，绕行时不进受限院落。</p>
+<article id="s11" data-rank="1" data-group="S07" data-key="东01">
+<div class="flex"><span class="id">东01</span><span class="badge">优先</span><span class="count"></span></div>
+<h3><a href="#s11">A 楼 · 两段西低屋</a></h3><p class="from"><b>站位</b>站在主楼与安学楼之间朝东，向北走到能同时看到两段低屋的位置。</p>
+<label class="task"><input type="checkbox" id="s11-1"><span>两段低屋中间是实墙、棚或露天？能否看到通向后侧的路？</span></label>
+<label class="task"><input type="checkbox" id="s11-2"><span>低屋与四层楼身在哪一段相接？拍到接缝、屋沿和墙脚。</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="东01 A 楼 · 两段西低屋记录"></textarea>
+</article>
+<article id="s12" data-rank="1" data-group="S07" data-key="东02">
+<div class="flex"><span class="id">东02</span><span class="badge">优先</span><span class="count"></span></div>
+<h3><a href="#s12">A 楼 · 南门与东侧坡路</a></h3><p class="from"><b>站位</b>从南侧正对一整排窗，走到东南角再沿坡路往北看。</p>
+<label class="task"><input type="checkbox" id="s12-1"><span>南门偏哪一端？从西头数到第几组窗，对面接哪条路？</span></label>
+<label class="task"><input type="checkbox" id="s12-2"><span>东端楼梯间和东低翼各有门吗？记门朝向、台阶数和雨篷。</span></label>
+<label class="task"><input type="checkbox" id="s12-3"><span>沿东侧往北走，哪头高？是连续缓坡，还是有平台、台阶？记下变坡点正对哪组窗，从北侧回拍楼梯间、低翼后墙和贴墙通道。</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="东02 A 楼 · 南门与东侧坡路记录"></textarea>
+</article>
+<article id="s13" data-rank="1" data-group="S08" data-key="东03">
+<div class="flex"><span class="id">东03</span><span class="badge">优先</span><span class="count"></span></div>
+<h3><a href="#s13">校医院 · 六格小路的真实走向</a></h3><p class="from"><b>站位</b>从东门沿医院正面往西，到西南角向北拍。如果是开放通道，再从另一头回拍。</p>
+<label class="task"><input type="checkbox" id="s13-1"><span>西墙外能否一直走到白顶房前的横路？若不通，在哪个转角或门口截止？</span></label>
+<label class="task"><input type="checkbox" id="s13-2"><span>若人走东侧，记录门卫与医院之间的入口、转折、出口。有没有穿楼通道？</span></label>
+<label class="task"><input type="checkbox" id="s13-3"><span>最窄处约能几人并行？路面有几级台阶，围墙和路沿各在哪侧？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="东03 校医院 · 六格小路的真实走向记录"></textarea>
+</article>
+<article id="s14" data-rank="1" data-group="S08" data-key="东04">
+<div class="flex"><span class="id">东04</span><span class="badge">优先</span><span class="count"></span></div>
+<h3><a href="#s14">校医院 · 楼身与入口</a></h3><p class="from"><b>站位</b>在南侧稍退一步拍全楼，再从东南角同时带上两面墙。</p>
+<label class="task"><input type="checkbox" id="s14-1"><span>门牌、十字、短檐和主入口现在在哪面？首层门前是台阶还是坡道？</span></label>
+<label class="task"><input type="checkbox" id="s14-2"><span>东端回翼向北伸多远？转角有没有雨棚或一层附房连到后院？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="东04 校医院 · 楼身与入口记录"></textarea>
+</article>
+<article id="s15" data-rank="1" data-group="S08" data-key="东05">
+<div class="flex"><span class="id">东05</span><span class="badge">优先</span><span class="count"></span></div>
+<h3><a href="#s15">东校门 · 人行口与路口</a></h3><p class="from"><b>站位</b>站在校内人行道朝校门看，再回望院前分岔。只拍建筑和铺装。</p>
+<label class="task"><input type="checkbox" id="s15-1"><span>人行通道与车道、门柱、门亭的相对顺序怎样？哪侧有便道接医院？</span></label>
+<label class="task"><input type="checkbox" id="s15-2"><span>门亭相对门柱靠里还是靠外？记录屋檐颜色、门柱样式和路边台阶。</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="东05 东校门 · 人行口与路口记录"></textarea>
+</article>
+<article id="s16" data-rank="1" data-group="S08" data-key="东06">
+<div class="flex"><span class="id">东06</span><span class="badge">优先</span><span class="count"></span></div>
+<h3><a href="#s16">后勤院 · 屋顶之间的缝</a></h3><p class="from"><b>站位</b>从院口公共道路沿白顶房向里看，在北侧可达处反向看一次。</p>
+<label class="task"><input type="checkbox" id="s16-1"><span>白顶房两处大开口朝哪边？与医院之间隔路、连棚还是封墙？</span></label>
+<label class="task"><input type="checkbox" id="s16-2"><span>长灰房、蓝顶库、斜放小房还各自独立吗？缝里能走人或通车吗？</span></label>
+<label class="task"><input type="checkbox" id="s16-3"><span>画个门洞顺序，标出院路在哪一排房前转弯、最终接到哪条路。</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="东06 后勤院 · 屋顶之间的缝记录"></textarea>
+</article>
+<article id="s17" data-rank="2" data-group="S09" data-key="东07">
+<div class="flex"><span class="id">东07</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s17">D 楼与东侧实验楼</a></h3><p class="from"><b>站位</b>沿 D 楼南北两面看入口，再站到实验楼两翼之间朝连接处拍。</p>
+<label class="task"><input type="checkbox" id="s17-1"><span>门牌对应哪一幢？楼梯塔、两个屋顶小间和低翼分别靠哪端？</span></label>
+<label class="task"><input type="checkbox" id="s17-2"><span>两翼之间的通道能否穿过？短翼连续开口有几扇门、几扇窗？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="东07 D 楼与东侧实验楼记录"></textarea>
+</article>
+<article id="s18" data-rank="2" data-group="S09" data-key="东08">
+<div class="flex"><span class="id">东08</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s18">旧食堂院 · 连廊与小红顶</a></h3><p class="from"><b>站位</b>沿白色低翼向院中红顶小屋看，带上两端接口。</p>
+<label class="task"><input type="checkbox" id="s18-1"><span>西边四个拱口哪些能走、哪些已封？L 形转角有没有台阶？</span></label>
+<label class="task"><input type="checkbox" id="s18-2"><span>蓝色连廊下能否横穿？红顶小屋哪面开门，后面有没有窄路？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="东08 旧食堂院 · 连廊与小红顶记录"></textarea>
+</article></section>
+<section class="zone" id="z2"><div class="line"><h2><i>02</i>C、E、F 楼与金工</h2><a href="#map">回目录 ↑</a></div><p class="muted">从蓝顶车间南侧横路辨认 C 楼，沿楼间步道到 E 楼，再从院路看 F 楼。不进车间。</p>
+<article id="s21" data-rank="1" data-group="S10" data-key="实01">
+<div class="flex"><span class="id">实01</span><span class="badge">优先</span><span class="count"></span></div>
+<h3><a href="#s21">C 楼 · 崇学楼</a></h3><p class="from"><b>站位</b>站在 C、E 两楼之间向北拍长立面，再在 C 楼北侧向南回拍。</p>
+<label class="task"><input type="checkbox" id="s21-1"><span>正门在南面还是北面？记路口、雨篷、窗列和入口的相对位置。</span></label>
+<label class="task"><input type="checkbox" id="s21-2"><span>从西到东低段、楼梯间、长段各几层、几组窗？错层处是竖窗还是实墙？</span></label>
+<label class="task"><input type="checkbox" id="s21-3"><span>从西端斜看山墙，有没有出去的平台门、外梯、附房或围栏？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="实01 C 楼 · 崇学楼记录"></textarea>
+</article>
+<article id="s22" data-rank="1" data-group="S11" data-key="实02">
+<div class="flex"><span class="id">实02</span><span class="badge">优先</span><span class="count"></span></div>
+<h3><a href="#s22">E 楼 · 门牌与错层</a></h3><p class="from"><b>站位</b>从两楼之间向南拍，再沿南侧道路找一处能看全东西两端的视点。</p>
+<label class="task"><input type="checkbox" id="s22-1"><span>记现在的楼名。南北哪一侧有门、门对不对着 C 楼的路？</span></label>
+<label class="task"><input type="checkbox" id="s22-2"><span>东西楼段分别数几排楼层窗、几组开间？突出楼梯间的窄窗在哪面？</span></label>
+<label class="task"><input type="checkbox" id="s22-3"><span>西北角的短凸出和低屋怎样相接？有无侧门、踏步、管道和外露楼梯？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="实02 E 楼 · 门牌与错层记录"></textarea>
+</article>
+<article id="s23" data-rank="1" data-group="S12" data-key="实03">
+<div class="flex"><span class="id">实03</span><span class="badge">优先</span><span class="count"></span></div>
+<h3><a href="#s23">F 楼 · 范学楼高低跨</a></h3><p class="from"><b>站位</b>从 C、E 楼之间的东西路朝东看，再从 F 楼西南角沿南面看。</p>
+<label class="task"><input type="checkbox" id="s23-1"><span>院路尽端是门厅、卷帘门还是窗？白色门框有多宽，左右有几扇门？</span></label>
+<label class="task"><input type="checkbox" id="s23-2"><span>南侧高楼几层？高低屋面在哪组窗切换，北段是一层通高还是分层？</span></label>
+<label class="task"><input type="checkbox" id="s23-3"><span>南端与东长边的门、高窗、雨棚分别有几组？地面通向哪条横路？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="实03 F 楼 · 范学楼高低跨记录"></textarea>
+</article>
+<article id="s24" data-rank="1" data-group="S12" data-key="实04">
+<div class="flex"><span class="id">实04</span><span class="badge">优先</span><span class="count"></span></div>
+<h3><a href="#s24">金工实习车间 · 蓝顶</a></h3><p class="from"><b>站位</b>从西南角拍长边和端墙，再沿南边走向 F 楼，回拍另一端。</p>
+<label class="task"><input type="checkbox" id="s24-1"><span>屋顶有几跨、屋脊沿哪个方向？浅色条带是透光天窗、凸起气楼还是换色板？看不清可跳过。</span></label>
+<label class="task"><input type="checkbox" id="s24-2"><span>从可见墙角数大门和高窗，哪边有装卸平台？墙裙和檐口是什么颜色？</span></label>
+<label class="task"><input type="checkbox" id="s24-3"><span>与 C 楼间的窄道能走通吗？北墙距东门道路之间有无便道、围栏或凹槽？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="实04 金工实习车间 · 蓝顶记录"></textarea>
+</article>
+<article id="s25" data-rank="2" data-group="S13" data-key="实05">
+<div class="flex"><span class="id">实05</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s25">拖曳水池与综合水池实验室</a></h3><p class="from"><b>站位</b>从两楼之间拍综合厅东墙和长厅北墙，往东找装卸口。南侧从红门沿长边分段拍，相邻照片留一组重复的窗。</p>
+<label class="task"><input type="checkbox" id="s25-1"><span>长馆在哪儿变高或变窄？高窗连续还是分跨，转角有几扇大门？</span></label>
+<label class="task"><input type="checkbox" id="s25-2"><span>靠轮机方向是连体、连廊还是留缝？端部坡道接哪条路？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="实05 拖曳水池与综合水池实验室记录"></textarea>
+</article>
+<article id="s26" data-rank="2" data-group="S14" data-key="实06">
+<div class="flex"><span class="id">实06</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s26">轮机工程实验室</a></h3><p class="from"><b>站位</b>西侧拍门牌与门扇，向东沿院路数南墙拱口，拍清拱下是墙、窗还是门。绕东端时顺看北面高窗。</p>
+<label class="task"><input type="checkbox" id="s26-1"><span>正门、拱口和大门分别在哪段？东端有没有独立小房或棚？</span></label>
+<label class="task"><input type="checkbox" id="s26-2"><span>与水池实验室之间是否有人行通道？台阶和高差落在哪侧？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="实06 轮机工程实验室记录"></textarea>
+</article></section>
+<section class="zone" id="z3"><div class="line"><h2><i>03</i>南门、日月湖和主楼</h2><a href="#map">回目录 ↑</a></div><p class="muted">沿南门中轴向北。已有立面无需重拍，优先记录桥头、背面和容易漏掉的支路。</p>
+<article id="s31" data-rank="2" data-group="S01 S02 R03" data-key="南01">
+<div class="flex"><span class="id">南01</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s31">哈工大星、哈工大路与南校门</a></h3><p class="from"><b>站位</b>在校内人行道拍门楼侧面，再朝中轴和校外路口各看一次。</p>
+<label class="task"><input type="checkbox" id="s31-1"><span>门洞有多深？人行口、门岗、花坛与公交来向如何衔接？</span></label>
+<label class="task"><input type="checkbox" id="s31-2"><span>星形标志背面有无文字或支撑？标志与隔离带、路口之间怎么接地？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="南01 哈工大星、哈工大路与南校门记录"></textarea>
+</article>
+<article id="s32" data-rank="2" data-group="S03 R01" data-key="南02">
+<div class="flex"><span class="id">南02</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s32">校训石与中轴步道</a></h3><p class="from"><b>站位</b>从石背朝南，再沿石两侧向北走到第一处岔路。</p>
+<label class="task"><input type="checkbox" id="s32-1"><span>背面有无刻字，底座几层？两侧步道是否对称，哪边先分叉？</span></label>
+<label class="task"><input type="checkbox" id="s32-2"><span>记树池间距、铺装变化和第一段坡的起止地标。</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="南02 校训石与中轴步道记录"></textarea>
+</article>
+<article id="s33" data-rank="2" data-group="S04 R01" data-key="南03">
+<div class="flex"><span class="id">南03</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s33">日月湖 · 西侧圆池与环湖路</a></h3><p class="from"><b>站位</b>从湖西路支口对准小圆池，再沿池边走到接湖岸的路。</p>
+<label class="task"><input type="checkbox" id="s33-1"><span>环形步道在哪几个方向开口？外沿到水面的距离约几步，哪侧有矮栏？</span></label>
+<label class="task"><input type="checkbox" id="s33-2"><span>湖西、湖东弯路有无漏掉的近路？记每条支路另一端接到哪里。</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="南03 日月湖 · 西侧圆池与环湖路记录"></textarea>
+</article>
+<article id="s34" data-rank="2" data-group="S04" data-key="南04">
+<div class="flex"><span class="id">南04</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s34">日月湖 · 桥头和南广场</a></h3><p class="from"><b>站位</b>顺着中轴由南向北走过桥，在台阶侧面取一张完整剖面。</p>
+<label class="task"><input type="checkbox" id="s34-1"><span>南北桥头各几级、几段？湖边横路在台阶上、中、下哪处接入？</span></label>
+<label class="task"><input type="checkbox" id="s34-2"><span>弧形大台阶的绿带、平台和两侧绕行坡道从哪级分开？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="南04 日月湖 · 桥头和南广场记录"></textarea>
+</article>
+<article id="s35" data-rank="3" data-group="S06" data-key="南05">
+<div class="flex"><span class="id">南05</span><span class="badge">可选</span><span class="count"></span></div>
+<h3><a href="#s35">主楼 · 北桥及两后院</a></h3><p class="from"><b>站位</b>站在北面东西路的桥侧，拍到桥下路面和上层入口。</p>
+<label class="task"><input type="checkbox" id="s35-1"><span>桥头与校史馆方向的岔路如何分开？栏杆端部、桥台和坡脚在哪？</span></label>
+<label class="task"><input type="checkbox" id="s35-2"><span>两侧小拱到北院之间各有哪些便道、侧门和花池？仅记遗漏。</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="南05 主楼 · 北桥及两后院记录"></textarea>
+</article>
+<article id="s36" data-rank="3" data-group="M02 M01" data-key="南06">
+<div class="flex"><span class="id">南06</span><span class="badge">可选</span><span class="count"></span></div>
+<h3><a href="#s36">G 楼与 M 楼 · 背面</a></h3><p class="from"><b>站位</b>从主楼广场分别走到两栋楼背后，优先看北门和转角。</p>
+<label class="task"><input type="checkbox" id="s36-1"><span>功学楼北翼哪个位置有门和设备？侧翼端头有没有路通向北面？</span></label>
+<label class="task"><input type="checkbox" id="s36-2"><span>明学楼报告厅外墙、后门和小路之间有没有坡道或矮台？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="南06 G 楼与 M 楼 · 背面记录"></textarea>
+</article>
+<article id="s37" data-rank="2" data-group="S05" data-key="南07">
+<div class="flex"><span class="id">南07</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s37">研学楼与科学与工业技术研究院</a></h3><p class="from"><b>站位</b>西院 HIT 绿坡正对弧廊看柱后，绕南北两门，到两楼之间侧看连廊，再到研究院东门。</p>
+<label class="task"><input type="checkbox" id="s37-1"><span>核对一、二号楼门牌。西院两梯与南北门各有几级，坡面字样、弧廊柱列和翼端窗怎样排？</span></label>
+<label class="task"><input type="checkbox" id="s37-2"><span>连廊两端各接几层，廊下能否通车，离地约几层门高？西附楼背面、后院入口和东门台阶分别怎样接路？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="南07 研学楼与科学与工业技术研究院记录"></textarea>
+</article></section>
+<section class="zone" id="z4"><div class="line"><h2><i>04</i>体育场、西南门与家属区</h2><a href="#map">回目录 ↑</a></div><p class="muted">沿场外路向西看场地边线。家属区只在现有公共道路上记录楼号和外轮廓。</p>
+<article id="s41" data-rank="2" data-group="W01 R01" data-key="西01">
+<div class="flex"><span class="id">西01</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s41">田径场 · 两看台</a></h3><p class="from"><b>站位</b>从西看台背后看通道，再看东看台背面与环场路。</p>
+<label class="task"><input type="checkbox" id="s41-1"><span>各有几个通行口？能否从看台下贯通，第一排台阶在哪侧落地？</span></label>
+<label class="task"><input type="checkbox" id="s41-2"><span>环场路和西侧进校路的缓坡从哪个路口开始？记转角、场门和看台间的相对高度。</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="西01 田径场 · 两看台记录"></textarea>
+</article>
+<article id="s42" data-rank="2" data-group="W02 W03" data-key="西02">
+<div class="flex"><span class="id">西02</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s42">篮球、排球、网球和轮滑场</a></h3><p class="from"><b>站位</b>沿公共路从南到北走一遍，按遇到的场地顺序记。</p>
+<label class="task"><input type="checkbox" id="s42-1"><span>每片场地的类型、并排数量、长边方向和主色是什么？</span></label>
+<label class="task"><input type="checkbox" id="s42-2"><span>哪些共用围网，门开哪侧？各片之间是平接、矮墙还是几级台阶？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="西02 篮球、排球、网球和轮滑场记录"></textarea>
+</article>
+<article id="s43" data-rank="2" data-group="W04" data-key="西03">
+<div class="flex"><span class="id">西03</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s43">西南门与蔷薇园</a></h3><p class="from"><b>站位</b>从门内朝花坛看，再拍园名牌所在的岔口。</p>
+<label class="task"><input type="checkbox" id="s43-1"><span>园名是否仍用蔷薇园？门楼、花坛、亭架和步道哪些还在？</span></label>
+<label class="task"><input type="checkbox" id="s43-2"><span>人行口出来先接场外路还是园路？沿路有没有没画出的短接线？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="西03 西南门与蔷薇园记录"></textarea>
+</article>
+<article id="s44" data-rank="3" data-group="W05" data-key="西04">
+<div class="flex"><span class="id">西04</span><span class="badge">可选</span><span class="count"></span></div>
+<h3><a href="#s44">柳苑 A、B、C、D 座</a></h3><p class="from"><b>站位</b>从临校园的路口远看，一张带楼号，一张带道路边界。</p>
+<label class="task"><input type="checkbox" id="s44-1"><span>沿街依次是哪几座？哪些属于校外，入口是否直接通校园？</span></label>
+<label class="task"><input type="checkbox" id="s44-2"><span>四座的层数、顶冠、阳台形式是否相同？有差别只记不同的一座。</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="西04 柳苑 A、B、C、D 座记录"></textarea>
+</article>
+<article id="s45" data-rank="3" data-group="W06" data-key="西05">
+<div class="flex"><span class="id">西05</span><span class="badge">可选</span><span class="count"></span></div>
+<h3><a href="#s45">桃苑 10 至 21 号</a></h3><p class="from"><b>站位</b>从公开导览牌或沿街楼号核楼序，无需穿行住宅院落。</p>
+<label class="task"><input type="checkbox" id="s45-1"><span>优先找 15、18、19、21 号，记它们与其余各排的相对位置，缺号可留空。</span></label>
+<label class="task"><input type="checkbox" id="s45-2"><span>各排屋脊是否同向？单元门朝哪边，坡地上在哪排出现台地、围墙或台阶？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="西05 桃苑 10 至 21 号记录"></textarea>
+</article></section>
+<section class="zone" id="z5"><div class="line"><h2><i>05</i>大服、餐厅与中部宿舍</h2><a href="#map">回目录 ↑</a></div><p class="muted">从博学楼、五公寓走向学苑餐厅，沿东侧横路看台阶和树池。去学子餐厅时再看下沉平台。</p>
+<article id="s51" data-rank="2" data-group="M03" data-key="中01">
+<div class="flex"><span class="id">中01</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s51">博学楼 · B 楼与蓝顶附房</a></h3><p class="from"><b>站位</b>从西端朝后侧拍，再从五公寓一侧看两幢屋顶的接口。</p>
+<label class="task"><input type="checkbox" id="s51-1"><span>蓝顶房与主楼是否连体？后侧低房之间能不能穿过？</span></label>
+<label class="task"><input type="checkbox" id="s51-2"><span>西端窗列与侧门各几组？入口前是短阶、坡道还是平地？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="中01 博学楼 · B 楼与蓝顶附房记录"></textarea>
+</article>
+<article id="s52" data-rank="2" data-group="M04" data-key="中02">
+<div class="flex"><span class="id">中02</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s52">大学生服务中心 · 大服与浴池</a></h3><p class="from"><b>站位</b>从五公寓方向看两处主要入口，再从浴池侧的公共道路朝北看。</p>
+<label class="task"><input type="checkbox" id="s52-1"><span>大服沿街各段几层？门洞和柱廊能否穿到院子，哪里有高出屋面的水箱或屋房？</span></label>
+<label class="task"><input type="checkbox" id="s52-2"><span>浴池旁独立小楼现在叫什么？与主楼之间是巷子还是连廊？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="中02 大学生服务中心 · 大服与浴池记录"></textarea>
+</article>
+<article id="s53" data-rank="2" data-group="D01 D02" data-key="中03">
+<div class="flex"><span class="id">中03</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s53">一、二公寓</a></h3><p class="from"><b>站位</b>沿两幢南北长边的道路走，重点看山墙和二公寓两个转角。</p>
+<label class="task"><input type="checkbox" id="s53-1"><span>一公寓两端的红色装饰、楼梯间窗与中段窗列有何不同？</span></label>
+<label class="task"><input type="checkbox" id="s53-2"><span>二公寓入口是否在东南段，西南台阶平台如何转向？东北端有几个出入口？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="中03 一、二公寓记录"></textarea>
+</article>
+<article id="s54" data-rank="2" data-group="D03 D04" data-key="中04">
+<div class="flex"><span class="id">中04</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s54">三、四公寓</a></h3><p class="from"><b>站位</b>站在两栋之间向两个方向各拍一张，再看东南角门廊。</p>
+<label class="task"><input type="checkbox" id="s54-1"><span>两幢阳台现在分别是敞开、封窗还是混用？外墙保温层、窗框颜色是否相同？</span></label>
+<label class="task"><input type="checkbox" id="s54-2"><span>楼梯窗的节奏、门廊位置、雨棚宽度和台阶分别有何差别？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="中04 三、四公寓记录"></textarea>
+</article>
+<article id="s55" data-rank="2" data-group="D05 R02" data-key="中05">
+<div class="flex"><span class="id">中05</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s55">五公寓 · 西阶与北坡</a></h3><p class="from"><b>站位</b>站在公寓门前路口先朝大服看，再向学苑餐厅方向看。</p>
+<label class="task"><input type="checkbox" id="s55-1"><span>西向有几级、几跑，最上一级与大服门口之间有无支路？</span></label>
+<label class="task"><input type="checkbox" id="s55-2"><span>向北缓坡从哪里开始，到哪一处变平？带上五公寓墙脚、门前平台与转角。</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="中05 五公寓 · 西阶与北坡记录"></textarea>
+</article>
+<article id="s56" data-rank="2" data-group="D06" data-key="中06">
+<div class="flex"><span class="id">中06</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s56">六公寓 · 东侧小路</a></h3><p class="from"><b>站位</b>从东端小路下口朝大路拍，走到上口回拍，顺带看西端圆角。</p>
+<label class="task"><input type="checkbox" id="s56-1"><span>小路是直上、斜上还是中间有折返？上下口对应哪组墙角或路灯？</span></label>
+<label class="task"><input type="checkbox" id="s56-2"><span>南北朝向的门分别在哪？圆端窗列、勒脚和东北长墙有何区别？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="中06 六公寓 · 东侧小路记录"></textarea>
+</article>
+<article id="s57" data-rank="2" data-group="D07" data-key="中07">
+<div class="flex"><span class="id">中07</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s57">七公寓 · 齐海楼</a></h3><p class="from"><b>站位</b>从外侧斜看连接段下方，能看见内院时带上院面。</p>
+<label class="task"><input type="checkbox" id="s57-1"><span>连廊下是否通行，净高相当几层门？底层有无柱廊和台阶？</span></label>
+<label class="task"><input type="checkbox" id="s57-2"><span>阳台封窗到哪一段？内院与外侧墙面颜色、门窗节奏是否相同？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="中07 七公寓 · 齐海楼记录"></textarea>
+</article>
+<article id="s58" data-rank="1" data-group="M06 M14" data-key="中08">
+<div class="flex"><span class="id">中08</span><span class="badge">优先</span><span class="count"></span></div>
+<h3><a href="#s58">学苑餐厅 · 台阶、树池与陶瓷实验室</a></h3><p class="from"><b>站位</b>从餐厅门前朝东拍到路中央的圆花坛，再从工大时刻下方大路往西回拍。</p>
+<label class="task"><input type="checkbox" id="s58-1"><span>集中高差的那组台阶有几级、几跑？最上一级和树池之间约几步？</span></label>
+<label class="task"><input type="checkbox" id="s58-2"><span>圆花坛直径约几步，两侧通道各能几人并行？球形树冠大约是花坛几倍宽？</span></label>
+<label class="task"><input type="checkbox" id="s58-3"><span>陶瓷实验室门牌、门洞与蓝色门分别在哪？横路接大路处有无路沿或小岔口？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="中08 学苑餐厅 · 台阶、树池与陶瓷实验室记录"></textarea>
+</article>
+<article id="s59" data-rank="2" data-group="M06 M14" data-key="中09">
+<div class="flex"><span class="id">中09</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s59">学苑餐厅后场与实验室附房</a></h3><p class="from"><b>站位</b>从侧巷看双梯背面，再从六公寓方向看两排屋面。</p>
+<label class="task"><input type="checkbox" id="s59-1"><span>双梯雨棚是否相接，后院门洞是贯通还是到此为止？主门头、低翼现在是什么样？</span></label>
+<label class="task"><input type="checkbox" id="s59-2"><span>陶瓷实验室背后有几间独立房？高低屋之间留多宽的通道？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="中09 学苑餐厅后场与实验室附房记录"></textarea>
+</article>
+<article id="s510" data-rank="1" data-group="M07 D09" data-key="中10">
+<div class="flex"><span class="id">中10</span><span class="badge">优先</span><span class="count"></span></div>
+<h3><a href="#s510">学子餐厅与九公寓 · 下沉平台</a></h3><p class="from"><b>站位</b>从较高的十字路口斜拍两边的挡土墙，顺公开步道到低处反向看。</p>
+<label class="task"><input type="checkbox" id="s510-1"><span>分别数路口到餐厅、到九公寓的级数。两处墙顶和墙脚各起止在哪个门或拐角？</span></label>
+<label class="task"><input type="checkbox" id="s510-2"><span>卸货一侧有无新增围挡、扩建和顶棚？侧巷门洞能否走到北路？</span></label>
+<label class="task"><input type="checkbox" id="s510-3"><span>九公寓连廊下有没有通路？墙边小梯、坡道和门前平台如何相接？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="中10 学子餐厅与九公寓 · 下沉平台记录"></textarea>
+</article>
+<article id="s511" data-rank="2" data-group="M08" data-key="中11">
+<div class="flex"><span class="id">中11</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s511">学子餐厅东 · 快递驿站</a></h3><p class="from"><b>站位</b>从南口沿两排房中间朝北看，再从外侧横路看北端。</p>
+<label class="task"><input type="checkbox" id="s511-1"><span>西侧折角和东边长屋有没有连棚、新增房或拆除？服务窗口开在哪一排？</span></label>
+<label class="task"><input type="checkbox" id="s511-2"><span>中间通道通到哪里？从哪几个方向能进出，北端是否封住？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="中11 学子餐厅东 · 快递驿站记录"></textarea>
+</article>
+<article id="s512" data-rank="2" data-group="D08 D10 D11" data-key="中12">
+<div class="flex"><span class="id">中12</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s512">八、十、十一公寓</a></h3><p class="from"><b>站位</b>沿宿舍外路按楼号拍一端一面，同一做法只拍一次。</p>
+<label class="task"><input type="checkbox" id="s512-1"><span>八公寓山墙和端部拱口如何收口？十公寓的院口、窗格与相邻楼有何差别？</span></label>
+<label class="task"><input type="checkbox" id="s512-2"><span>十一公寓主入口在哪个转角，背面山墙有窗吗？三栋之间靠什么路连通？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="中12 八、十、十一公寓记录"></textarea>
+</article></section>
+<section class="zone" id="z6"><div class="line"><h2><i>06</i>丁香园、十二公寓与北坡</h2><a href="#map">回目录 ↑</a></div><p class="muted">先在坡脚记录起点，再沿同一条线上行。逐段记级数、平台和支路，避免把不同山路接成一条。</p>
+<article id="s61" data-rank="1" data-group="M11 M10 D12 R02" data-key="坡01">
+<div class="flex"><span class="id">坡01</span><span class="badge">优先</span><span class="count"></span></div>
+<h3><a href="#s61">十二公寓上山路 · 楼梯分段</a></h3><p class="from"><b>站位</b>从学子餐厅北、丁香园南侧的坡脚向上走，到十二公寓方向的大路回望。</p>
+<label class="task"><input type="checkbox" id="s61-1"><span>记每段级数和平台长度，例如“8 级／平台约 5 步／左岔”。中途有平坡或转折吗？</span></label>
+<label class="task"><input type="checkbox" id="s61-2"><span>哪几段带扶手、中央分隔或旁侧坡道？最窄处能几人并行？</span></label>
+<label class="task"><input type="checkbox" id="s61-3"><span>记望海女神、路口和终点的先后顺序，并拍上口接大路处。</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="坡01 十二公寓上山路 · 楼梯分段记录"></textarea>
+</article>
+<article id="s62" data-rank="1" data-group="M10 M09 R02" data-key="坡02">
+<div class="flex"><span class="id">坡02</span><span class="badge">优先</span><span class="count"></span></div>
+<h3><a href="#s62">望海园 · 望海女神与工大时刻</a></h3><p class="from"><b>站位</b>站在女神基座外侧转一圈，再从花钟下方大路朝坡上拍。</p>
+<label class="task"><input type="checkbox" id="s62-1"><span>雕像朝向哪座楼或海面？基座是圆、方还是多边，分几层？</span></label>
+<label class="task"><input type="checkbox" id="s62-2"><span>围绕雕像的弧路向哪两侧分开，各自接到大路哪段？补树下近路、花钟旁支路。</span></label>
+<label class="task"><input type="checkbox" id="s62-3"><span>花钟现状、台基边线和坡脚的道路分别怎样相接？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="坡02 望海园 · 望海女神与工大时刻记录"></textarea>
+</article>
+<article id="s63" data-rank="2" data-group="M11 N04" data-key="坡03">
+<div class="flex"><span class="id">坡03</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s63">丁香园 · 圆台至练车场</a></h3><p class="from"><b>站位</b>从圆台沿东向上坡小路走到练车场一侧，回望接点。</p>
+<label class="task"><input type="checkbox" id="s63-1"><span>上坡是连续还是有短阶？东口落在练车场边路哪一段，途中还有哪些岔口？</span></label>
+<label class="task"><input type="checkbox" id="s63-2"><span>练车场当前用途和边界有变吗？平地与外侧坡地靠矮墙、栏杆还是土坡相接？</span></label>
+<label class="task"><input type="checkbox" id="s63-3"><span>圆台、亭廊和池边红桥各接哪条园路？有无环路被封或改铺？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="坡03 丁香园 · 圆台至练车场记录"></textarea>
+</article>
+<article id="s64" data-rank="2" data-group="M12" data-key="坡04">
+<div class="flex"><span class="id">坡04</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s64">海棠园 · 两池与桥</a></h3><p class="from"><b>站位</b>从衔接丁香园的路口向低侧拍，再从两个桥端顺岸看。</p>
+<label class="task"><input type="checkbox" id="s64-1"><span>从路口下到池边在哪里变坡或下阶？两桥分别通向哪条路？</span></label>
+<label class="task"><input type="checkbox" id="s64-2"><span>两池之间连通方式、亭子位置、岸墙材料和池边步道宽度怎样？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="坡04 海棠园 · 两池与桥记录"></textarea>
+</article>
+<article id="s65" data-rank="2" data-group="M13" data-key="坡05">
+<div class="flex"><span class="id">坡05</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s65">松海南园、三元亭与百年学子林</a></h3><p class="from"><b>站位</b>先找园名牌，再沿外侧步道记录首末两个路口。</p>
+<label class="task"><input type="checkbox" id="s65-1"><span>三处名称分别对应哪一片？亭子在岔口的哪一侧、几根柱、什么屋面？</span></label>
+<label class="task"><input type="checkbox" id="s65-2"><span>林下哪些路能穿出，哪些只通到座椅或纪念物？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="坡05 松海南园、三元亭与百年学子林记录"></textarea>
+</article>
+<article id="s66" data-rank="2" data-group="D12 D18" data-key="坡06">
+<div class="flex"><span class="id">坡06</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s66">十二公寓与天雅苑</a></h3><p class="from"><b>站位</b>从大路看十二公寓西端和东侧院口，沿路走到天雅苑两条短路入口。</p>
+<label class="task"><input type="checkbox" id="s66-1"><span>十二公寓背面和底层各露出几层？深色基座在哪里被坡面遮住？</span></label>
+<label class="task"><input type="checkbox" id="s66-2"><span>天雅苑门牌具体指哪几翼？两条小路各通向哪扇门，平台边缘有没有矮墙？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="坡06 十二公寓与天雅苑记录"></textarea>
+</article>
+<article id="s67" data-rank="2" data-group="D13 D14" data-key="坡07">
+<div class="flex"><span class="id">坡07</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s67">十三公寓 · 西南与东北两栋</a></h3><p class="from"><b>站位</b>从两幢之间的高差处朝两座门厅看，带上路面。</p>
+<label class="task"><input type="checkbox" id="s67-1"><span>A、B 门牌各在哪一栋？西南栋门前与东侧坡路如何接上？</span></label>
+<label class="task"><input type="checkbox" id="s67-2"><span>东北栋背面能看见多少层，底层有无贯通门洞、平台或外梯？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="坡07 十三公寓 · 西南与东北两栋记录"></textarea>
+</article>
+<article id="s68" data-rank="2" data-group="D15 D16 D17" data-key="坡08">
+<div class="flex"><span class="id">坡08</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s68">十四公寓 · 南中北三栋</a></h3><p class="from"><b>站位</b>从南往北沿外侧走，记录每次上、下台阶对应的楼号。</p>
+<label class="task"><input type="checkbox" id="s68-1"><span>南 A、中 B、北 C 的实际顺序与入口朝向怎样？南栋后侧坡道通到哪里？</span></label>
+<label class="task"><input type="checkbox" id="s68-2"><span>两处连接段首层能否穿过？北端高差由挡墙、台阶还是斜坡承担？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="坡08 十四公寓 · 南中北三栋记录"></textarea>
+</article></section>
+<section class="zone" id="z7"><div class="line"><h2><i>07</i>图书馆、北区教学与活动场地</h2><a href="#map">回目录 ↑</a></div><p class="muted">以图书馆为参照，优先走北侧与两端。遇到新建区域只记从公共道路可见的现状。</p>
+<article id="s71" data-rank="1" data-group="N01" data-key="北01">
+<div class="flex"><span class="id">北01</span><span class="badge">优先</span><span class="count"></span></div>
+<h3><a href="#s71">图书馆 · 弧面、阶下和环路</a></h3><p class="from"><b>站位</b>在宽阶一侧横看平台下方，再沿平环路走到背面。</p>
+<label class="task"><input type="checkbox" id="s71-1"><span>阶下是实墙、架空还是有门？几跑台阶、几道扶手，花池在哪一级转向？</span></label>
+<label class="task"><input type="checkbox" id="s71-2"><span>东西两端的坡道分别从哪条路起，在哪里接上环路？</span></label>
+<label class="task"><input type="checkbox" id="s71-3"><span>北面入口、柱列和后勤口之间的次序怎样？用转角作参照。</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="北01 图书馆 · 弧面、阶下和环路记录"></textarea>
+</article>
+<article id="s72" data-rank="2" data-group="N02" data-key="北02">
+<div class="flex"><span class="id">北02</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s72">大学生活动中心</a></h3><p class="from"><b>站位</b>从东侧门架朝院内看，绕到后面看低厅接口。</p>
+<label class="task"><input type="checkbox" id="s72-1"><span>能否从门架下贯穿？内院与外路有没有台阶、坡道或围栏？</span></label>
+<label class="task"><input type="checkbox" id="s72-2"><span>背部低厅伸出几组窗，是否另有独立侧门或小路？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="北02 大学生活动中心记录"></textarea>
+</article>
+<article id="s73" data-rank="2" data-group="N03 N04" data-key="北03">
+<div class="flex"><span class="id">北03</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s73">综合球类馆、足球场与拓展区</a></h3><p class="from"><b>站位</b>从球馆东侧看高窗网格，走到北端再望向场地。</p>
+<label class="task"><input type="checkbox" id="s73-1"><span>屋脊几跨、白色竖格如何分段，北端大门和附房在哪里？</span></label>
+<label class="task"><input type="checkbox" id="s73-2"><span>附近小足球场、拓展设施有无改建？记围网、出入口与球馆之间的路。</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="北03 综合球类馆、足球场与拓展区记录"></textarea>
+</article>
+<article id="s74" data-rank="2" data-group="N05" data-key="北04">
+<div class="flex"><span class="id">北04</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s74">宁学楼 · N 楼</a></h3><p class="from"><b>站位</b>从门厅沿外侧到两处院口，斜拍圆厅和连接段。</p>
+<label class="task"><input type="checkbox" id="s74-1"><span>两个院口哪个能穿行？底层地面是否同高，侧阶在哪边？</span></label>
+<label class="task"><input type="checkbox" id="s74-2"><span>后廊窗柱有几组，圆厅、楼梯间和主楼由哪一段相接？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="北04 宁学楼 · N 楼记录"></textarea>
+</article>
+<article id="s75" data-rank="2" data-group="M05" data-key="北05">
+<div class="flex"><span class="id">北05</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s75">校史馆 · 博物馆</a></h3><p class="from"><b>站位</b>从主楼北桥方向到馆前，绕到西端朝背面看。</p>
+<label class="task"><input type="checkbox" id="s75-1"><span>入口台阶几级？两侧坡道在哪儿平接山路？</span></label>
+<label class="task"><input type="checkbox" id="s75-2"><span>西侧拱口是否能穿行，背部附楼、屋顶和台基怎样错开？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="北05 校史馆 · 博物馆记录"></textarea>
+</article>
+<article id="s76" data-rank="2" data-group="N06 N07" data-key="北06">
+<div class="flex"><span class="id">北06</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s76">探海楼及海侧楼名</a></h3><p class="from"><b>站位</b>从校园导览牌对到公开楼牌，再沿可通行的东侧长边看。</p>
+<label class="task"><input type="checkbox" id="s76-1"><span>探海楼、海空天实验大楼、现场实试楼分别对应哪里？同址、异址或不在校内均可记。</span></label>
+<label class="task"><input type="checkbox" id="s76-2"><span>东侧长边、坡道、入口和高低段怎样排列？未挂牌处不凭轮廓定名。</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="北06 探海楼及海侧楼名记录"></textarea>
+</article>
+<article id="s77" data-rank="2" data-group="N08 N09 N14" data-key="北07">
+<div class="flex"><span class="id">北07</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s77">勤学楼、海洋智能感知技术大楼与预留地</a></h3><p class="from"><b>站位</b>路过新导览牌、北部预留地或东侧体育馆规划位置时看一眼。</p>
+<label class="task"><input type="checkbox" id="s77-1"><span>逐项记挂牌启用、在建、空地、现作其他用途或未找到。新旧名称以当日牌子为准。</span></label>
+<label class="task"><input type="checkbox" id="s77-2"><span>若已有实体，带一张邻楼和最近路口同框的远景，记朝向、层数和是否占用原路。</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="北07 勤学楼、海洋智能感知技术大楼与预留地记录"></textarea>
+</article></section>
+<section class="zone" id="z8"><div class="line"><h2><i>08</i>西北门、创业园与后海</h2><a href="#map">回目录 ↑</a></div><p class="muted">可选延伸段。只沿开放的校内道路和滨海步道走，隔墙、封闭地块及海侧设施无需靠近。</p>
+<article id="s81" data-rank="2" data-group="N11 R03" data-key="海01">
+<div class="flex"><span class="id">海01</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s81">西门、西北门与北门</a></h3><p class="from"><b>站位</b>从各门校内侧看门牌和出口衔接的道路。</p>
+<label class="task"><input type="checkbox" id="s81-1"><span>西北门与北门是否同一个口？哪几个口现可步行出入？</span></label>
+<label class="task"><input type="checkbox" id="s81-2"><span>各门与北环海路、福山路及内部上坡路分别怎样连接，转弯处有无辅路？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="海01 西门、西北门与北门记录"></textarea>
+</article>
+<article id="s82" data-rank="2" data-group="N10" data-key="海02">
+<div class="flex"><span class="id">海02</span><span class="badge">顺路</span><span class="count"></span></div>
+<h3><a href="#s82">创新创业园 · 南北两翼</a></h3><p class="from"><b>站位</b>从两翼之间的公共路看连接段，再从侧面拍面海一侧。</p>
+<label class="task"><input type="checkbox" id="s82-1"><span>中间首层可否横穿？两翼屋檐高差多大，有无院墙分隔？</span></label>
+<label class="task"><input type="checkbox" id="s82-2"><span>西侧附房与楼梯塔位置、迎海面窗列和背面出入口有哪些差异？</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="海02 创新创业园 · 南北两翼记录"></textarea>
+</article>
+<article id="s83" data-rank="3" data-group="N12" data-key="海03">
+<div class="flex"><span class="id">海03</span><span class="badge">可选</span><span class="count"></span></div>
+<h3><a href="#s83">电子工程研究所及海侧附属楼</a></h3><p class="from"><b>站位</b>从公开导览牌和路边看楼群外形即可。</p>
+<label class="task"><input type="checkbox" id="s83-1"><span>两处红顶是否相连？门厅、楼梯窗和两楼之间的台基如何衔接？</span></label>
+<label class="task"><input type="checkbox" id="s83-2"><span>海边蓝顶及港池北岸长楼是否在校园边界内？没有公开标识可略过。</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="海03 电子工程研究所及海侧附属楼记录"></textarea>
+</article>
+<article id="s84" data-rank="3" data-group="N13 R03" data-key="海04">
+<div class="flex"><span class="id">海04</span><span class="badge">可选</span><span class="count"></span></div>
+<h3><a href="#s84">后海、金海滩与山坡</a></h3><p class="from"><b>站位</b>在开放步道的起点、坡顶和终点各记一个可辨认的路口。</p>
+<label class="task"><input type="checkbox" id="s84-1"><span>沿海道路哪里由坡变平、哪里有台阶或挡墙？步道到哪一处截止？</span></label>
+<label class="task"><input type="checkbox" id="s84-2"><span>校园山路接海边的是哪一条？远处被树遮住、围住或中断的路分别记下。</span></label>
+<textarea rows="1" placeholder="现场结论、照片号或未看清的原因" aria-label="海04 后海、金海滩与山坡记录"></textarea>
+</article></section>
+<footer class="muted"><div class="line"><b>哈工大（威海）校园复原　·　实勘手册</b><a href="#top">回页首 ↑</a></div>
+<p class="data">按项目分组索引、逐栋复核表、补充视角和 D135、D136 现场待核项整理。勾选表示已现场核实，实际结果请写在备注里。打印按当前筛选范围，导出包括所有已记录点位。也可直接发点位编号和照片。</p></footer></main>
+<script>
+"use strict";
+(()=>{
+ const by=id=>document.getElementById(id), find=(p,s)=>Array.from(p.querySelectorAll(s)), zones=find(document,'.zone'), points=find(document,'article').map(a=>({a,key:a.dataset.key,checks:find(a,'input'),note:a.querySelector('textarea'),title:a.querySelector('h3').innerText,query:(a.dataset.group+' '+a.innerText).toLowerCase()}));
+ const store='hitwh.inspection.dec18.v1', save=by('save'), search=by('search'), view=by('view');
+ let available=true,previous={};
+ function warn(){available=false;by('storage').innerText='此预览不能持久保存，离开前点“导出记录”。若下载被拦截，选中全文后复制。'}
+ try {localStorage.setItem(store+'.check','ok');localStorage.removeItem(store+'.check');previous=JSON.parse(localStorage.getItem(store)||'{}')||{};
+ by('storage').innerText='勾选和备注保存在当前浏览器本机，换设备或关闭预览前请导出。无网络也能使用。勾选后请在下方写结论。'} catch (_) {warn()}
+ function size(t){t.style.height='auto';t.style.height=Math.max(46,t.scrollHeight+4)+'px'}
+ for (const p of points){const prev=previous[p.key];if(prev&&Array.isArray(prev.checks)){p.checks.forEach((c,i)=>c.checked=prev.checks[i]===true);p.note.value=String(prev.note||'')}}
+ function write(){
+  const data={};
+  for (const p of points)data[p.key]={checks:p.checks.map(c=>c.checked),note:p.note.value};
+  if(available)try{localStorage.setItem(store,JSON.stringify(data))}catch(_){warn()}
+  by('out').hidden=true
+ }
+ const dorms=['','一','二','三','四','五','六','七','八','九','十','十一','十二','十三','十四'];
+ function matchPoint(p,q){
+  const d=q.match(/^第?(\d+|[一二三四五六七八九十]+)号?(?:学生)?公寓(.*)$/);
+  if(d){
+   const n=Number(d[1])||dorms.indexOf(d[1]);
+   if(n<1||n>14)return false;
+   const codes=n===14?['D15','D16','D17']:n===13?['D13','D14']:['D'+String(n).padStart(2,'0')];
+   if(!codes.some(c=>p.a.dataset.group.split(' ').includes(c)))return false;
+   q=d[2]
+  }
+  return (p.query+' '+p.note.value.toLowerCase()).replace(/\s/g,'').includes(q)
+ }
+ function refresh(ev){
+  const q=search.value.normalize('NFKC').toLowerCase().replace(/\s/g,'').replace('学院餐厅','学苑餐厅').replace('实习工厂','金工').replace('工大石刻','工大时刻').replace('怡学楼','e楼').replace('功学楼','g楼').replace('明学楼','m楼').replace('安学楼','a楼').replace('大福','大服'),f=view.value;
+  let done=0,total=0,shown=0;
+  for(const p of points){
+   const count=p.checks.filter(c=>c.checked).length,complete=count===p.checks.length,noted=p.note.value.trim().length>0;
+   done+=count;total+=p.checks.length;
+   const hit=matchPoint(p,q);
+   const writing=f==='left'&&p.a.contains(document.activeElement);
+   p.a.hidden=!(hit&&(f==='all'||(f==='one'&&p.a.dataset.rank==='1')||(f==='left'&&(!complete||writing))||(f==='notes'&&(count||noted))));
+   p.a.classList.toggle('done',complete);
+   p.a.querySelector('.count').innerText=complete?'已核实':count+' / '+p.checks.length;
+   if(!p.a.hidden)shown++;
+  }
+  zones.forEach(z=>z.hidden=!z.querySelector('article:not([hidden])'));
+  by('empty').hidden=shown>0;
+  by('progress').innerText='核实 '+done+' / '+total+' 项 · 显示 '+shown+' 处';
+  by('bar').value=done;
+  points.forEach(p=>{if(!p.a.hidden&&p.note.value)size(p.note)});
+  if(ev) (shown?document.querySelector('article:not([hidden])'):by('empty')).scrollIntoView()
+ }
+ function reset(){search.value='';view.value='all';refresh()}
+ by('reset').onclick=reset;
+ by('map').addEventListener('click',e=>{if(e.target.closest('a'))reset()});
+ search.oninput=refresh;view.onchange=refresh;
+ document.querySelector('main').addEventListener('input',e=>{
+  if(e.target.type==='checkbox'){write();refresh()}
+  if(e.target.matches('article textarea')){size(e.target);write()}
+ });
+ const calendar=()=>{const d=new Date();return new Date(d-d.getTimezoneOffset()*60000).toISOString().slice(0,10)};
+ save.onclick=()=>{
+  const rows=['哈工大（威海）校园实勘　导出日期 '+calendar(),by('progress').innerText.split(' · ')[0],''];
+  for(const p of points){
+   if(!p.note.value.trim()&&!p.checks.some(c=>c.checked))continue;
+   rows.push(p.key+'　'+p.title);
+   p.checks.forEach(c=>rows.push((c.checked?'[已核] ':'[待核] ')+c.nextElementSibling.textContent));
+   if(p.note.value.trim())rows.push('记录　'+p.note.value.trim());
+   rows.push('')
+  }
+  by('out').hidden=false;
+  by('how').textContent=rows.length===3?'尚无记录。勾选核查项或写下备注后即可导出。':'已整理全部记录。如未下载，请选中下方全文后复制。';
+  const out=by('report');out.value=rows.join('\r\n');out.hidden=by('choose').hidden=rows.length===3;
+  if(rows.length>3)try{
+   const a=document.createElement('a'),url=URL.createObjectURL(new Blob(['\uFEFF',out.value],{type:'text/plain;charset=utf-8'}));
+   a.href=url;a.download='哈威实勘-'+calendar()+'.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)
+  }catch(_){}
+  by('out').scrollIntoView()
+ };
+ by('choose').onclick=()=>{by('report').focus();by('report').select();by('report').setSelectionRange(0,by('report').value.length)};
+ by('close').onclick=()=>by('out').hidden=true;
+ document.body.classList.add('on');refresh();
+})();
+</script></html>

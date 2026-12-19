@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>主楼与功学楼 · 哈工大威海校园复原</title>
+<style>
+:root{font-family:"Segoe UI","Microsoft YaHei UI",sans-serif;font-size:15px;color:#1e2e30;background:#f6f6f2;--sea:#005d60;--line:#d2dad8}
+*{box-sizing:border-box}body{margin:0}header{border-bottom:1px solid var(--line);background:#fff}
+main,header>div,footer{width:min(1500px,94%);margin:auto}
+header>div,nav,.row,.tools,.rangeTools,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header>div,footer{justify-content:space-between}header>div{padding:11px 0}strong{font-weight:650;letter-spacing:.03em}
+nav{gap:4px}a,button{font:inherit;color:var(--sea);text-underline-offset:4px}
+button,nav a{cursor:pointer;padding:8px 13px;text-decoration:none;border:1px solid transparent;border-radius:6px;background:none}
+button:hover,nav a:hover{background:#e4eeea}nav a[aria-current],button[aria-pressed=true]{background:var(--sea);color:white}
+button:focus-visible,a:focus-visible,.frame:focus-within{outline:3px solid #bb782e;outline-offset:3px}
+h1{font-size:clamp(1.35rem,2vw,1.9rem);font-weight:650;line-height:1.25;margin:0}p{line-height:1.75;margin:.3rem 0}
+.row{justify-content:space-between;padding:15px 0 9px}.counter{font-size:13px;color:var(--sea);font-variant-numeric:tabular-nums;letter-spacing:.1em}
+.view{display:grid;grid-template-columns:172px minmax(0,1fr);gap:22px;align-items:start}
+aside{display:flex;flex-direction:column;gap:2px}aside button{text-align:left;white-space:nowrap;color:#2e4042}
+aside small{font-size:.82rem;margin-right:10px;opacity:.78;font-variant-numeric:tabular-nums}
+figure{margin:0;min-width:0}.well{background:#e5ebe9;border-radius:8px;padding:0;overflow:hidden;box-shadow:inset 0 0 0 1px #0001}
+.frame{position:relative;aspect-ratio:var(--r);width:min(100%,max(650px,calc((100dvh - 277px)*var(--r))));margin:auto;overflow:hidden;background:#dce4e3;--cut:40%}
+img{display:block;width:100%;height:100%;object-fit:contain;position:absolute;top:0;left:0;user-select:none}
+#before{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#bar{position:absolute;left:var(--cut);top:0;bottom:0;width:2px;transform:translateX(-1px);background:#fff;box-shadow:0 0 6px #0006}
+#bar:after{content:"‹  ›";display:grid;place-content:center;white-space:pre;background:#fff;color:#005d60;font:700 22px/1 sans-serif;width:40px;height:40px;border-radius:50%;position:absolute;left:1px;top:50%;transform:translate(-50%,-50%);box-shadow:0 1px 9px #0003}
+input[type=range]{cursor:ew-resize;opacity:0;position:absolute;inset:0;width:100%;height:100%;margin:0;touch-action:pan-y}
+.frame:focus-within{outline-offset:-4px}.badge{position:absolute;pointer-events:none;top:12px;padding:6px 10px;font-size:13px;border-radius:4px;background:#122f33dc;color:white}
+#left{left:12px}#right{right:12px}.tools{justify-content:space-between;margin:10px 0 6px;gap:8px;font-size:.91rem}
+.rangeTools{gap:2px}.tools button{padding:6px 12px;border:1px solid var(--line)}
+details{margin-top:6px;font-size:.88rem;color:#465f5d}summary{cursor:pointer}code{display:inline-block;background:#e6eeeb;color:#183841;padding:7px 10px;user-select:all;white-space:normal}
+footer{margin:18px auto;padding:13px 0 17px;border-top:1px solid var(--line);font-size:13px;color:#536365}footer a{white-space:nowrap}
+[hidden]{display:none!important}
+@media(max-width:900px){.view{display:flex;flex-direction:column;gap:10px}aside{flex-direction:row;width:100%;overflow:auto;padding:3px 0}
+aside small{display:none}figure,.frame{width:100%}aside button{padding:7px 10px}header>div{gap:6px}nav a{padding:7px 9px}header strong{font-size:.96rem}.tools{font-size:.85rem}.tools button{padding:6px 10px}p{font-size:.94rem}.badge{font-size:11px;padding:4px 7px}#bar:after{width:29px;height:29px}footer{gap:8px}}
+</style></head>
+<body>
+<header><div><strong>哈工大（威海）　校园复原</strong><nav aria-label="区域"><a href="#roof">G 楼屋面</a><a href="#gong">G 楼窗与柱</a><a href="#main">主楼收口</a><a href="../phase43-D126/桥头对照.html">南桥头 ↗</a></nav></div></header>
+<main>
+<div class="row"><h1 id="heading"></h1><span class="counter" id="count"></span></div>
+<div class="view"><aside id="list" aria-label="选择视角"></aside>
+<figure><div class="well"><div class="frame" id="frame">
+<img alt="" id="after"><img alt="" id="before"><div id="bar"></div>
+<input type="range" min="0" max="100" value="40" id="slide" aria-label="调整左侧修前图占比">
+<span class="badge" id="left">修前</span><span class="badge" id="right">修后</span>
+</div></div>
+<figcaption>
+<div class="tools"><div id="switcher" class="rangeTools"><button data-pos="100">修前</button><button data-pos="50">拖动对比</button><button data-pos="0">修后</button></div><a id="photo" target="_blank" rel="noopener">打开修后原图 ↗</a></div>
+<p id="caption" aria-live="polite"></p>
+<details><summary>在建造服查看相近视角</summary>
+<p>高处机位请先开启创造飞行。点击指令即可选中复制，游戏视野和光影会影响构图。</p><code id="tp"></code></details>
+</figcaption></figure></div></main>
+<footer><span>2026.12.18　依据 26.4 存档方块和朝向绘制，材质、透光与题字为示意。修前图包含该批开工前的手改。</span><span><a href="../D42/R06.jpg">东南航拍</a>　<a href="../D42/R08.jpg">屋顶航拍</a>　<a href="../D42/R19.jpg">背面航拍</a></span></footer>
+<script>
+const scenes={"roof": {"title": "G 楼屋面", "items": [{"n": "屋顶俯视", "desc": "东、西两翼的分级与斜墙同向，北翼向正北缓升。三个翼端都比鼓座周围高 3 格。", "w": 1816, "h": 1220, "after": "屋顶俯视.png", "before": "屋顶俯视-原.png", "tp": "/tp @s -350 125.38 -696 180.0 64.5"}, {"n": "三翼屋面", "desc": "从玩家截图附近向北看。中央留平，坡面分别向画面的左、右和后方抬起。", "w": 2000, "h": 1080, "after": "三翼屋面.png", "before": "三翼屋面-原.png", "tp": "/tp @s -347.83 50.22 -682.22 177.7 17.9"}, {"n": "从鼓座向北", "desc": "北翼每隔 5 至 6 格升半格，到北端设备前铺平。", "w": 1704, "h": 1040, "after": "从鼓座向北.png", "before": "从鼓座向北-原.png", "tp": "/tp @s -348 35.38 -747 180.0 5.7"}, {"n": "东翼缓坡", "desc": "从东南侧沿斜翼看向山花，坡面在墙内收住。", "w": 1696, "h": 1060, "after": "东翼缓坡.png", "before": "东翼缓坡-原.png", "tp": "/tp @s -321 35.38 -719 -87.3 9.5"}, {"n": "西翼缓坡", "desc": "与东翼镜像。压顶到屋面的高差至少 1 格。", "w": 1696, "h": 1060, "after": "西翼缓坡.png", "before": "西翼缓坡-原.png", "tp": "/tp @s -379 35.38 -719 87.3 9.5"}, {"n": "翼端与山花", "desc": "保留原山花和白色墙头，灰色坡面从内侧接到墙根。", "w": 1664, "h": 1072, "after": "翼端与山花.png", "before": "翼端与山花-原.png", "tp": "/tp @s -280 46.38 -686 144.9 19.5"}, {"n": "北端设备", "desc": "北端机组整体抬高 3 格，保留原有外壳、深色开口和盖板。", "w": 1700, "h": 1010, "after": "北端设备.png", "before": "北端设备-原.png", "tp": "/tp @s -376 42.38 -772 -112.9 19.5"}, {"n": "北翼缓坡", "desc": "从北端向中央看，经过缓坡回到穹顶脚下的平面。", "w": 1696, "h": 1060, "after": "北翼缓坡.png", "before": "北翼缓坡-原.png", "tp": "/tp @s -347 42.88 -805 3.7 15.2"}, {"n": "东南俯瞰", "desc": "门前双亭、中央红穹顶和三个抬高的翼端。", "w": 1940, "h": 1312, "after": "东南俯瞰.png", "before": "", "tp": "/tp @s -241 104.38 -610 139.8 25.6"}, {"n": "东北斜翼", "desc": "从后侧看斜翼与北翼的交接。", "w": 1860, "h": 1216, "after": "东北斜翼.png", "before": "", "tp": "/tp @s -236 73.38 -840 49.1 19.0"}, {"n": "西北转角", "desc": "内折挑台上方留出低处的汇合平台。", "w": 1784, "h": 1140, "after": "西北转角.png", "before": "", "tp": "/tp @s -427 42.38 -807 -34.5 17.3"}]}, "main": {"title": "主楼收口", "items": [{"n": "东配楼压顶", "desc": "截图所在立面。看四根柱子的两侧，补齐后排墙内半格缺口，前栏保持镂空。", "w": 1792, "h": 1050, "after": "../phase43-D128/东配楼压顶.png", "before": "../phase43-D128/东配楼压顶-原.png", "tp": "/tp @s 132.05 28.5 -684.24 -166.9 2.7"}, {"n": "西配楼压顶", "desc": "对称处理西配楼。两边共 32 格，保留已修的 3 格，补齐其余 29 格。", "w": 1792, "h": 1050, "after": "../phase43-D128/西配楼压顶.png", "before": "../phase43-D128/西配楼压顶-原.png", "tp": "/tp @s -132.05 28.5 -684.24 166.9 2.7"}, {"n": "压顶内侧", "desc": "沿压顶向柱脚斜看，外挑的边线和后面的墙面分别连续。", "w": 1728, "h": 1024, "after": "../phase43-D128/压顶内侧.png", "before": "../phase43-D128/压顶内侧-原.png", "tp": "/tp @s 123.3 28.88 -699 -136.1 5.7"}, {"n": "东配楼柱头", "desc": "柱身接到檐下，山花和柱帽仍有进退。", "w": 1740, "h": 976, "after": "../phase43-D128/东配楼柱头.png", "before": "../phase43-D128/东配楼柱头-原.png", "tp": "/tp @s 126 44.38 -684 -151.4 -11.3"}, {"n": "后阳台", "desc": "东配楼北侧。两翼进深不同，按各自后墙位置补齐。", "w": 1728, "h": 1024, "after": "../phase43-D128/后阳台.png", "before": "../phase43-D128/后阳台-原.png", "tp": "/tp @s 146 28.38 -803 16.9 2.4"}, {"n": "正门挑檐", "desc": "门廊与主体相接处还原整墙，保留四对柱、题额与台阶。", "w": 1760, "h": 1000, "after": "../phase43-D128/正门挑檐.png", "before": "../phase43-D128/正门挑檐-原.png", "tp": "/tp @s -22 19.38 -699 -152.4 -3.6"}, {"n": "中楼阳台", "desc": "修正托件与挑台之间的空隙，保留原有栏杆节奏。", "w": 1750, "h": 1010, "after": "../phase43-D128/中楼阳台.png", "before": "../phase43-D128/中楼阳台-原.png", "tp": "/tp @s -8 49.38 -706 -167.8 3.0"}, {"n": "主楼全貌", "desc": "两翼及中轴总览。灰窗和拱道没有改动。", "w": 1960, "h": 1090, "after": "../phase43-D128/主楼全貌.png", "before": "", "tp": "/tp @s 1 53.38 -432 179.8 1.6"}]}, "gong": {"title": "G 楼窗与柱", "items": [{"n": "功学楼南面", "desc": "大窗统一用灰色染色玻璃。原先的绿色和模拟窗帘的背板都已撤掉。", "w": 2000, "h": 984, "after": "功学楼南面.png", "before": "../phase43-D127/功学楼南面-原.png", "tp": "/tp @s -350 40.38 -527 180.0 2.5"}, {"n": "东南斜翼", "desc": "从手改样段看白色壁柱、底托、窗楣和椭圆窗收边。", "w": 1800, "h": 1080, "after": "../phase43-D127/东南斜翼.png", "before": "../phase43-D127/东南斜翼-原.png", "tp": "/tp @s -325.25 27.91 -684.26 -165.8 13.3"}, {"n": "西南斜翼", "desc": "将样段移到对侧时同步翻转楼梯朝向和内外转角。", "w": 1800, "h": 1080, "after": "../phase43-D127/西南斜翼.png", "before": "../phase43-D127/西南斜翼-原.png", "tp": "/tp @s -374.75 27.91 -684.26 165.8 13.3"}, {"n": "东阳台柱脚", "desc": "对应玩家指出的半砖嵌墙。侧墙连续，栏杆压顶止于柱脚。", "w": 1750, "h": 1060, "after": "../phase43-D127/东阳台柱脚.png", "before": "../phase43-D127/东阳台柱脚-原.png", "tp": "/tp @s -277.5 26.38 -701 128.9 9.4"}, {"n": "西阳台柱脚", "desc": "另一端的阳台也保留栏杆和压顶，端柱改为整块。", "w": 1750, "h": 1060, "after": "../phase43-D127/西阳台柱脚.png", "before": "../phase43-D127/西阳台柱脚-原.png", "tp": "/tp @s -422.5 26.38 -701 -128.9 9.4"}, {"n": "内侧望窗", "desc": "从楼内向外看。2,748 格灰玻璃均能通向相应楼层，室内暂未装修。", "w": 1792, "h": 1032, "after": "../phase43-D127/内侧望窗.png", "before": "../phase43-D127/内侧望窗-原.png", "tp": "/tp @s -342 14.88 -730 -34.3 0.0"}, {"n": "后立面", "desc": "后折面壁柱和窗头跟随朝向收边，保留北端中央实墙。", "w": 1960, "h": 1030, "after": "后立面.png", "before": "../phase43-D127/后立面-原.png", "tp": "/tp @s -351 60.38 -910 -0.4 10.2"}, {"n": "门前", "desc": "正门、左侧缓坡和右侧功学楼门牌。", "w": 1656, "h": 1192, "after": "../phase43-D127/门前.png", "before": "", "tp": "/tp @s -358 11.38 -674 -167.8 -10.5"}, {"n": "穹顶", "desc": "八角鼓座的灰窗、压檐、红色肋线与尖顶。", "w": 1472, "h": 1088, "after": "../phase43-D127/穹顶.png", "before": "", "tp": "/tp @s -306 60.38 -688 134.3 13.7"}]}};
+const el=id=>document.getElementById(id);
+const slide=el('slide'),frame=el('frame'),pad=n=>String(n).padStart(2,'0');
+function split(n){
+ slide.value=n; frame.style.setProperty('--cut',n+'%');slide.setAttribute('aria-valuetext','修前占 '+n+'%');
+ el('bar').hidden=n==0||n==100;el('left').hidden=n<12;el('right').hidden=n>88;
+ for(const b of document.querySelectorAll('[data-pos]'))b.setAttribute('aria-pressed',String(+b.dataset.pos===+n||(b.dataset.pos==='50'&&n>0&&n<100)));
+}
+function show(){
+ const [k,num]=location.hash.slice(1).split('/'),key=Object.hasOwn(scenes,k)?k:'roof',section=scenes[key];
+ const index=Number.isInteger(+num)&&+num>=1&&+num<=section.items.length ? +num-1:0;
+ const v=section.items[index];el('heading').textContent=v.n;document.title=v.n+' · 威海校园复原';
+ el('count').textContent=section.title+'　'+pad(index+1)+' / '+pad(section.items.length);
+ for(const a of document.querySelectorAll('nav a')){if(a.getAttribute('href')==='#'+key)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
+ const list=el('list'),focused=list.contains(document.activeElement);
+ list.replaceChildren(...section.items.map((o,i)=>{
+  const b=document.createElement('button'),s=document.createElement('small');s.textContent=pad(i+1);b.append(s,o.n);
+  b.onclick=()=>{location.hash=key+'/'+(i+1)};b.setAttribute('aria-pressed',String(i===index));return b;
+ }));
+ const active=list.children[index];if(focused)active.focus({preventScroll:true});
+ list.scrollLeft=Math.max(0,active.offsetLeft-list.offsetLeft-list.clientWidth/2+active.offsetWidth/2);
+ el('after').src=v.after;el('after').alt=v.n+'修后';el('photo').href=v.after;
+ if(v.before)el('before').src=v.before;else el('before').removeAttribute('src');
+ el('before').alt=v.n+'修前';el('before').hidden=slide.hidden=el('switcher').hidden=!v.before;
+ frame.style.setProperty('--r',v.w/v.h);el('caption').textContent=v.desc;el('tp').textContent=v.tp;
+ split(v.before?43:0);
+}
+slide.oninput=()=>split(+slide.value);for(const b of document.querySelectorAll('[data-pos]'))b.onclick=()=>split(+b.dataset.pos);
+window.onhashchange=show;show()
+</script></body></html>

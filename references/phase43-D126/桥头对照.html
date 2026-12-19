@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>南广场 · 日月湖桥头</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f7f2;color:#1c3332;font:16px/1.6 "Microsoft YaHei",sans-serif}main{max-width:1200px;margin:auto;padding:clamp(15px,3vw,40px)}header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.9rem;margin:0 0 1em}h1{margin:0;font-size:clamp(23px,2.7vw,36px);letter-spacing:.01em}small{letter-spacing:.1em;color:#52685b;font-size:12px}a{color:#21635a}img{display:block;width:100%}.compare{position:relative;border-radius:.8em;overflow:hidden;--split:40%;box-shadow:0 0 0 1px #11392c10}.original{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--split)) 0 0)}.seam{position:absolute;inset:0 auto 0 var(--split);width:3px;background:white;transform:translateX(-50%)}.seam:after{content:"↔";position:absolute;top:50%;left:50%;background:#fff;border-radius:50%;box-shadow:0 3px 10px #0003;padding:.25em .5em;transform:translate(-50%,-50%);font-weight:bold}.kind{position:absolute;bottom:12px;padding:4px 11px;background:#17332bd9;color:white;border-radius:4px;font-size:14px}.old{left:12px}.new{right:12px}input{display:block;width:100%;margin:1rem 0 0;accent-color:#27695c;cursor:ew-resize}.stats{display:flex;gap:1em 2em;flex-wrap:wrap;justify-content:space-between;padding-bottom:1em}strong{color:#236354}p{margin:1em 0}summary{cursor:pointer}details img{margin-top:1em;border-radius:10px}footer{color:#57736a;font-size:14px;margin-top:1.25em}
+</style>
+<main>
+<header><div><small>HITwh　／　D126　·　2026.12.17</small><h1>日月湖桥南端</h1></div></header>
+<div class="compare" id="preview">
+<img src="南桥头.png" alt="收边后整齐的石阶与侧向铺装">
+<img src="手改后原况.png" class="original" alt="手改台阶后待接缝的桥头">
+<div class="seam"></div><span class="kind old">手改后原况</span><span class="kind new">衔接完成</span>
+</div>
+<input type="range" min="0" max="100" value="40" aria-label="拖动对照施工前后" oninput="document.getElementById('preview').style.setProperty('--split',this.value+'%')">
+<p>拖动滑杆对照。保留原有桥面和玩家调整的石阶，补齐台阶下的两条石砖边线，两侧从湖边步道分两次各下降半格接回中轴。</p>
+<div class="stats"><span>玩家手改 <strong>48 格保留</strong></span><span>阶前平台 <strong>12 × 10 格</strong></span><span>最大步差 <strong>0.5 格</strong></span><span>复核走面 <strong>1,908 处</strong></span></div>
+<details><summary>展开湖岸俯视</summary><img src="湖岸与桥阶.png" alt="两岸步道及南桥头半级衔接"></details>
+<footer>两图按施工服保存后回读的方块位置和形状绘制，颜色与光影为示意。测量范围限桥头，图外校园省略。</footer>
+</main>
+</html>

@@ -1,0 +1,22 @@
+﻿用途,26.4原版方块,旧表摘要,D89复核
+暖墙,minecraft:smooth_sandstone,公寓暂用浅黄、南门和创业园浅黄墙面，转角用整块,学子餐厅、七至九公寓等按分区试配，十与十一另核
+白墙,minecraft:white_concrete,主楼和研学楼大面，避开长排接缝,保留主楼与 N 楼，学子餐厅仅用作分色
+线脚,minecraft:smooth_quartz,门套、窗楣、水平腰线,保持浅色，区别于暖墙
+柱身,minecraft:quartz_pillar,竖纹沿 Y，柱头两侧外挑半砖,保留样板，弧廊柱色另核
+压顶,minecraft:smooth_quartz_slab,半格檐线，平台边缘上半砖,保留薄檐
+斜檐,minecraft:smooth_quartz_stairs,山花、拱肩，左右镜像放置,保留拱肩与斜檐
+石基,minecraft:polished_andesite,首层石材与基座，沿坡逐级收口,保留，餐厅下层另加红褐带
+绿窗,minecraft:cyan_stained_glass_pane,主楼凹窗，退入一格，分格处加实墙,保留主楼，门厅玻璃分开试
+深窗,minecraft:gray_stained_glass,弧廊、斜墙用整块玻璃防止窗格断开,保留整块玻璃，幕墙局部另试青色
+金属,minecraft:iron_bars,栏杆与塔尖，转角检验连接,保留，转角查连接
+穹顶,minecraft:light_gray_concrete,圆座以上逐层缩圈，留出分层阴影,研学楼先试更亮的大面
+深门,minecraft:dark_oak_planks,门框及题字底板，通行口不封堵,门洞阴影不等于木板，仍待核
+红墙,minecraft:bricks,公寓旧影红砖对照，D34 暂不采用,不因端墙红即改砖墙
+红顶,minecraft:red_terracotta,G 楼中央红顶、宿舍红檐,M、G 红帽保留红系，和活动中心分开
+蓝篷,minecraft:blue_concrete,M 楼和学苑雨篷、西看台蓝棚,保留西棚，七公寓和 M 楼按板阵区分
+橙框,minecraft:orange_terracotta,N 楼 B19 旧色备查，现用浅色框,保留旧色备查，N 楼不恢复
+赭红框,minecraft:red_concrete,活动中心门架、球馆竖框，颜色待试建对比,两楼同试偏玫红组，不推广到所有红墙
+棕基,minecraft:brown_terracotta,十二公寓与天雅苑首层、连体二层中央拱框，N 楼弧廊红褐腰板,十二公寓和天雅苑比较红褐，N 楼不套用
+灰墙,minecraft:light_gray_concrete,实验区墙板与浅龛，腰线和墙体错开,不凭偏蓝阴影改色
+蓝门,minecraft:blue_concrete,陶瓷实验室门套候选，门洞中部留通行,缺近景，留候选
+青瓦,minecraft:deepslate_tile_stairs,校史馆坡顶用楼梯收坡，穹顶逐圈内收,缺近景，留候选

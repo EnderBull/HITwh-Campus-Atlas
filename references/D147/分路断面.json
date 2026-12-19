@@ -1,0 +1,602 @@
+{
+  "场南路": {
+    "sections": 621,
+    "checked": 8686,
+    "differentBefore": 142,
+    "maxBefore": 1.5,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "住宅南路": {
+    "sections": 531,
+    "checked": 7424,
+    "differentBefore": 227,
+    "maxBefore": 1,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "中段南北路": {
+    "sections": 206,
+    "checked": 2050,
+    "differentBefore": 42,
+    "maxBefore": 1,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "东段南北路": {
+    "sections": 241,
+    "checked": 2410,
+    "differentBefore": 80,
+    "maxBefore": 0.5,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "东路扩口": {
+    "sections": 1,
+    "checked": 220,
+    "differentBefore": 1,
+    "maxBefore": 1,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "西端纵路": {
+    "sections": 88,
+    "checked": 1408,
+    "differentBefore": 0,
+    "maxBefore": 0.0,
+    "maxAfter": 0.0,
+    "differentAfter": 0
+  },
+  "西端弯头": {
+    "sections": 1,
+    "checked": 705,
+    "differentBefore": 1,
+    "maxBefore": 0.5,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "湖西纵路": {
+    "sections": 314,
+    "checked": 4396,
+    "differentBefore": 0,
+    "maxBefore": 0.0,
+    "maxAfter": 0.0,
+    "differentAfter": 0
+  },
+  "东端转弯平场": {
+    "sections": 1,
+    "checked": 624,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "东斜路": {
+    "sections": 227,
+    "checked": 3104,
+    "differentBefore": 21,
+    "maxBefore": 0.5,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "球场过街": {
+    "sections": 1,
+    "checked": 252,
+    "differentBefore": 1,
+    "maxBefore": 1,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "北排东口": {
+    "sections": 1,
+    "checked": 300,
+    "differentBefore": 1,
+    "maxBefore": 1,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "南排东口": {
+    "sections": 1,
+    "checked": 324,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "北排中口": {
+    "sections": 1,
+    "checked": 288,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "南排中口": {
+    "sections": 1,
+    "checked": 244,
+    "differentBefore": 1,
+    "maxBefore": 0.5,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "西段横巷口": {
+    "sections": 1,
+    "checked": 70,
+    "differentBefore": 1,
+    "maxBefore": 0.5,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "东段横巷口": {
+    "sections": 1,
+    "checked": 70,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "环场南段": {
+    "sections": 1,
+    "checked": 2943,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "Q91": {
+    "sections": 503,
+    "checked": 3016,
+    "differentBefore": 138,
+    "maxBefore": 0.5,
+    "maxAfter": 0.0,
+    "differentAfter": 0
+  },
+  "西巷圆场-1012": {
+    "sections": 21,
+    "checked": 328,
+    "differentBefore": 20,
+    "maxBefore": 1,
+    "maxAfter": 0.0,
+    "differentAfter": 0
+  },
+  "西巷圆场-914": {
+    "sections": 21,
+    "checked": 238,
+    "differentBefore": 14,
+    "maxBefore": 1,
+    "maxAfter": 0.0,
+    "differentAfter": 0
+  },
+  "Q95": {
+    "sections": 299,
+    "checked": 1794,
+    "differentBefore": 181,
+    "maxBefore": 0.5,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "Q96": {
+    "sections": 97,
+    "checked": 485,
+    "differentBefore": 5,
+    "maxBefore": 0.5,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "Q97": {
+    "sections": 97,
+    "checked": 485,
+    "differentBefore": 14,
+    "maxBefore": 0.5,
+    "maxAfter": 0.0,
+    "differentAfter": 0
+  },
+  "Q93": {
+    "sections": 172,
+    "checked": 1056,
+    "differentBefore": 85,
+    "maxBefore": 1,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "Q94 纵段": {
+    "sections": 168,
+    "checked": 840,
+    "differentBefore": 78,
+    "maxBefore": 0.5,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "Q94 横段": {
+    "sections": 134,
+    "checked": 670,
+    "differentBefore": 134,
+    "maxBefore": 0.5,
+    "maxAfter": 0.0,
+    "differentAfter": 0
+  },
+  "Q92 纵段": {
+    "sections": 70,
+    "checked": 398,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "Q92 斜段": {
+    "sections": 1,
+    "checked": 580,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "Q121 纵段": {
+    "sections": 85,
+    "checked": 472,
+    "differentBefore": 0,
+    "maxBefore": 0.0,
+    "maxAfter": 0.0,
+    "differentAfter": 0
+  },
+  "Q121 横段": {
+    "sections": 119,
+    "checked": 646,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "Q122": {
+    "sections": 90,
+    "checked": 555,
+    "differentBefore": 51,
+    "maxBefore": 1,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "Q123": {
+    "sections": 143,
+    "checked": 715,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "Q124": {
+    "sections": 73,
+    "checked": 404,
+    "differentBefore": 3,
+    "maxBefore": 0.5,
+    "maxAfter": 0.0,
+    "differentAfter": 0
+  },
+  "Q89": {
+    "sections": 110,
+    "checked": 656,
+    "differentBefore": 3,
+    "maxBefore": 0.5,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "Q90": {
+    "sections": 195,
+    "checked": 390,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "Q139": {
+    "sections": 141,
+    "checked": 283,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "Q138": {
+    "sections": 19,
+    "checked": 38,
+    "differentBefore": 0,
+    "maxBefore": 0.0,
+    "maxAfter": 0.0,
+    "differentAfter": 0
+  },
+  "单元 T10-1": {
+    "sections": 20,
+    "checked": 100,
+    "differentBefore": 0,
+    "maxBefore": 0.0,
+    "maxAfter": 0.0,
+    "differentAfter": 0
+  },
+  "单元 T10-2": {
+    "sections": 20,
+    "checked": 100,
+    "differentBefore": 1,
+    "maxBefore": 0.5,
+    "maxAfter": 0.0,
+    "differentAfter": 0
+  },
+  "单元 T10-3": {
+    "sections": 20,
+    "checked": 100,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T11-1": {
+    "sections": 24,
+    "checked": 120,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T11-2": {
+    "sections": 24,
+    "checked": 120,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T11-3": {
+    "sections": 24,
+    "checked": 120,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T12-1": {
+    "sections": 14,
+    "checked": 70,
+    "differentBefore": 0,
+    "maxBefore": 0.0,
+    "maxAfter": 0.0,
+    "differentAfter": 0
+  },
+  "单元 T12-2": {
+    "sections": 14,
+    "checked": 70,
+    "differentBefore": 0,
+    "maxBefore": 0.0,
+    "maxAfter": 0.0,
+    "differentAfter": 0
+  },
+  "单元 T12-3": {
+    "sections": 14,
+    "checked": 70,
+    "differentBefore": 0,
+    "maxBefore": 0.0,
+    "maxAfter": 0.0,
+    "differentAfter": 0
+  },
+  "单元 T13-1": {
+    "sections": 19,
+    "checked": 95,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T13-2": {
+    "sections": 19,
+    "checked": 95,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T13-3": {
+    "sections": 19,
+    "checked": 95,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T14-1": {
+    "sections": 33,
+    "checked": 165,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T14-2": {
+    "sections": 31,
+    "checked": 155,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T14-3": {
+    "sections": 33,
+    "checked": 165,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T15-1": {
+    "sections": 21,
+    "checked": 105,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T15-2": {
+    "sections": 22,
+    "checked": 110,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T15-3": {
+    "sections": 21,
+    "checked": 105,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T16-1": {
+    "sections": 25,
+    "checked": 125,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T16-2": {
+    "sections": 29,
+    "checked": 145,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T17-1": {
+    "sections": 33,
+    "checked": 165,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T17-2": {
+    "sections": 33,
+    "checked": 165,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T17-3": {
+    "sections": 33,
+    "checked": 165,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T18-1": {
+    "sections": 1,
+    "checked": 489,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T19-1": {
+    "sections": 43,
+    "checked": 215,
+    "differentBefore": 0,
+    "maxBefore": 0.0,
+    "maxAfter": 0.0,
+    "differentAfter": 0
+  },
+  "单元 T19-2": {
+    "sections": 43,
+    "checked": 215,
+    "differentBefore": 0,
+    "maxBefore": 0.0,
+    "maxAfter": 0.0,
+    "differentAfter": 0
+  },
+  "单元 T20-1": {
+    "sections": 30,
+    "checked": 150,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T20-2": {
+    "sections": 30,
+    "checked": 150,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T20-3": {
+    "sections": 30,
+    "checked": 150,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T20-4": {
+    "sections": 30,
+    "checked": 150,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "单元 T21-1": {
+    "sections": 44,
+    "checked": 220,
+    "differentBefore": 0,
+    "maxBefore": 0.0,
+    "maxAfter": 0.0,
+    "differentAfter": 0
+  },
+  "单元 T21-2": {
+    "sections": 44,
+    "checked": 220,
+    "differentBefore": 0,
+    "maxBefore": 0.0,
+    "maxAfter": 0.0,
+    "differentAfter": 0
+  },
+  "湖西北岔": {
+    "sections": 43,
+    "checked": 258,
+    "differentBefore": 4,
+    "maxBefore": 0.5,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "湖西南岔平段": {
+    "sections": 22,
+    "checked": 132,
+    "differentBefore": 0,
+    "maxBefore": 0,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "湖西南岔斜段": {
+    "sections": 41,
+    "checked": 247,
+    "differentBefore": 4,
+    "maxBefore": 0.5,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "湖西南缓弯": {
+    "sections": 42,
+    "checked": 263,
+    "differentBefore": 9,
+    "maxBefore": 0.5,
+    "maxAfter": 0,
+    "differentAfter": 0
+  },
+  "湖西南斜岔": {
+    "sections": 67,
+    "checked": 298,
+    "differentBefore": 13,
+    "maxBefore": 0.5,
+    "maxAfter": 0,
+    "differentAfter": 0
+  }
+}

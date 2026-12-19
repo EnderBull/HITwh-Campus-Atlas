@@ -34,6 +34,8 @@ jobs:
           site = Path('_site')
           site.mkdir()
           copytree('references', site / 'references')
+          for name in ['全校实勘清单.html', '平行哈威_3D地形手机版.html']:
+              copyfile(name, site / name)
           copyfile('LICENSE', site / 'LICENSE')
           nav = Path('校园资料导航.html')
           page = nav.read_text(encoding='utf8').replace(
@@ -42,6 +44,8 @@ jobs:
               (site / name).write_text(page, encoding='utf8')
 
           for photo in Path('参考照片').rglob('*'):
+              if {'720云全景', '平行哈威B线路大体'}.intersection(photo.parts):
+                  continue
               if not photo.is_file() or photo.suffix.lower() not in ('.jpg', '.jpeg'):
                   continue
               target = site / photo
